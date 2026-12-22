@@ -464,7 +464,7 @@
             fetch("/api/enquiry",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)})
               .then(function(r){return r.json().catch(function(){return {success:r.ok};});})
               .then(function(j){
-                if(j&&j.success){ f.reset(); sid=newSubmissionId(); s.style.color="var(--green)"; s.textContent="Thank you - your enquiry has reached our team. We will reply within 12 working hours."; return; }
+                if(j&&j.success){ if(typeof gtag==="function"){ gtag("event","generate_lead",{form_page:location.pathname,product_interest:data.product||"not set"}); } f.reset(); sid=newSubmissionId(); s.style.color="var(--green)"; s.textContent="Thank you - your enquiry has reached our team. We will reply within 12 working hours."; return; }
                 if(j&&j.conflict){ changed(j.message); return; }
                 if(j&&j.refresh){ say(j.message||"This page is out of date. Please refresh it and send your enquiry again."); return; }
                 fail();
