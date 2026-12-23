@@ -1165,6 +1165,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
   }
   function send(){
     if(busy) return;
+    var p=problem(); if(p){ say(p[1]); p[0].focus(); return; }
     var fd=new FormData(f), data={}; fd.forEach(function(v,k){data[k]=v;});
     if(data.company_website){ s.style.color="var(--green)"; s.textContent="Thank you."; f.reset(); return; }
     data.submission_id=sid;
@@ -1187,7 +1188,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     if(!f.elements.consent.checked) return [f.elements.consent,"Please tick the box to agree to us replying to your enquiry."];
     return null;
   }
-  f.addEventListener("submit",function(e){ e.preventDefault(); if(busy) return; var p=problem(); if(p){ say(p[1]); p[0].focus(); return; } send(); });
+  f.addEventListener("submit",function(e){ e.preventDefault(); send(); });
   // "Request Details" on a product fills in that product, so the enquiry names the design.
   Array.prototype.forEach.call(document.querySelectorAll("[data-enquire]"),function(a){
     a.addEventListener("click",function(){
