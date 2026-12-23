@@ -442,6 +442,31 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
 }
 @media (prefers-reduced-motion:reduce){.nav-toggle-bars span,header nav .nav-inner{transition:none;}}
 </style>
+<style id="ah-enq-style">
+.ah-enq{background:var(--sand);padding:72px 0;scroll-margin-top:150px;}
+.hero-cta{display:inline-block;text-decoration:none;background:var(--cream);color:var(--green);padding:15px 32px;font-size:15px;font-weight:600;border-radius:2px;}
+.hero-cta:hover,.hero-cta:focus-visible{background:var(--terracotta);color:var(--green-deep);}
+.ah-enq-inner{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:0.85fr 1.15fr;gap:56px;align-items:start;}
+.ah-enq h2{font-family:'Fraunces',Georgia,serif;font-size:38px;font-weight:500;color:var(--green);line-height:1.15;margin-bottom:16px;}
+.ah-enq h2 em{font-style:normal;}
+.ah-enq .lede{font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:15px;line-height:1.7;color:#4a4a4a;margin-bottom:22px;}
+.ah-enq .rea{font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13.5px;line-height:1.7;color:#4a4a4a;margin:0 0 8px;padding-left:22px;position:relative;}
+.ah-enq .rea:before{content:"\2713";position:absolute;left:0;color:var(--terracotta);font-weight:700;}
+.ah-enq form{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.ah-enq input,.ah-enq select,.ah-enq textarea{width:100%;padding:13px 15px;border:1px solid #d8d2c8;background:#fff;color:var(--charcoal);font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;border-radius:2px;}
+.ah-enq textarea{grid-column:1/-1;min-height:110px;resize:vertical;}
+.ah-enq ::placeholder{color:#8A847E;}
+.ah-enq button{grid-column:1/-1;background:var(--green);color:var(--cream);border:none;padding:16px;font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;font-family:'Hanken Grotesk',system-ui,sans-serif;cursor:pointer;border-radius:2px;}
+.ah-enq button:hover{background:#22392f;}
+.ah-enq button:disabled{opacity:.6;cursor:default;}
+.ah-enq .consent{grid-column:1/-1;display:flex;align-items:flex-start;gap:10px;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12.5px;line-height:1.55;color:var(--gray-mid);cursor:pointer;}
+.ah-enq .consent input{width:18px;height:18px;min-width:18px;flex:0 0 auto;margin:2px 0 0;padding:0;accent-color:var(--green);cursor:pointer;}
+.ah-enq .consent a{color:var(--green);font-weight:600;text-decoration:underline;}
+.ah-enq .status{grid-column:1/-1;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13.5px;margin:0;min-height:1em;}
+.ah-enq .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+@media(max-width:1024px){.ah-enq{scroll-margin-top:110px;}}
+@media(max-width:900px){.ah-enq-inner{grid-template-columns:1fr;gap:32px;}.ah-enq form{grid-template-columns:1fr;}}
+</style>
 </head>
 <body>
 
@@ -495,8 +520,8 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     <p class="hero-eyebrow">Bath Collection</p>
     <h1 class="hero-headline">Cotton Bath Mat &amp; Bath Rug <br><em>Manufacturer</em> from India</h1>
     <p class="hero-sub">Tufted, Woven, Reversible, Organic, Kids’, Shaped &amp; Crochet — GOTS and OEKO-TEX Certified</p>
+    <a class="hero-cta" href="#enquiry">Request a Trade Quote</a>
   </div>
-  <div class="scroll-hint">Scroll</div>
 </section>
 
 <!-- INTRO SECTION -->
@@ -517,7 +542,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
   <div class="section-inner">
     <p class="section-label">Bath Mats &amp; Bath Rugs</p>
     <h2 class="section-title">Every Construction,<br><em>One Factory</em></h2>
-    <p class="section-body">Whether your market calls them bath mats or bath rugs, we make them here &mdash; tufted, chenille, woven, reversible, organic, kids', shaped and hand-crocheted, as single rugs, sets or runners. Every construction can be produced to GOTS and OEKO-TEX certification, in your palette, under your own label.</p>
+    <p class="section-body">Whether your market calls them bath mats or bath rugs, we make them here &mdash; tufted, chenille, woven, reversible, organic, kids', shaped and hand-crocheted, as single rugs, sets or runners. Every construction can be produced to GOTS and OEKO-TEX certification, in your palette, under your brand.</p>
     <div class="cat-grid">
       <a class="cat-tile" href="tufted-cotton-bath-mats.html"><img src="images/Bathmats/AH-BT-BM-012.webp" alt="Cotton tufted bath mat" loading="lazy"><div class="scrim"></div><div class="body"><h3>Tufted Cotton Bath Mats</h3><p class="spec">Cut &amp; loop, combo and carved tufted pile. Depth, absorbency and recovery underfoot.</p><span class="more">Explore &rarr;</span></div></a>
       <a class="cat-tile" href="woven-bath-mats.html"><img src="images/Bathmats/AH-BT-BM-019.webp" alt="Woven cotton bath mat with pebble relief" loading="lazy"><div class="scrim"></div><div class="body"><h3>Woven Bath Mats</h3><p class="spec">Pebble, bubble and ribbed relief woven on the loom. No pile to shed, faster drying.</p><span class="more">Explore &rarr;</span></div></a>
@@ -550,7 +575,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Cut & Loop Bathmat</h3>
           <p class="product-desc">Cut & loop pile construction giving a two-level texture with high absorbency. 100% ring-spun cotton, dense pile weight, with non-slip latex backing. Standard sizes 50x80cm and 60x90cm; custom dimensions and colourways for hospitality contracts. Supplied to lifestyle retail and mid-to-upper hospitality programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Cut & Loop Pile</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -561,7 +586,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Embroidered Bathmat</h3>
           <p class="product-desc">Flat-woven cotton bathmat with embroidered border and motif detailing. Designs available in botanical, geometric and custom patterns to buyer artwork. Standard sizes 50x80cm and 60x90cm; custom dimensions on request. Supplied to bathroom gifting and lifestyle retail programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Hand Embroidered</span><span class="product-badge">Custom Designs</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -572,7 +597,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Combo Tufted Bathmat</h3>
           <p class="product-desc">Combination of tufted pile and flat-woven sections producing geometric or stripe effects through contrasting pile heights. Dense cotton construction, high absorbency, with non-slip latex backing. Custom patterns and colourways to buyer spec. Supplied to modern-interiors retail and hospitality programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Combo Tufted</span><span class="product-badge">Custom Patterns</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -583,7 +608,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Blush Stripe Tufted Bathmat</h3>
           <p class="product-desc">Dusty rose-blush tufted bathmat with a horizontal ribbed stripe texture and a tonal dotted stitch border. Dense pile, high-absorbency cotton construction, with non-slip latex backing. Available in coordinating tonal colourways. Supplied to boutique hospitality and lifestyle retail programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Tufted Stripe</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -594,7 +619,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Ivory Scallop Edge Tufted Bathmat</h3>
           <p class="product-desc">Ivory tufted bathmat with a scalloped/wavy outer edge and a raised rectangular tufted border frame. Shaped silhouette, tonal finish, with non-slip latex backing. Available in natural, ivory and ecru colourways. Supplied to interiors retail, boutique hospitality and gifting programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Scallop Edge</span><span class="product-badge">Tufted Border</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -605,7 +630,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Cream Ribbed Stripe Plush Bathmat</h3>
           <p class="product-desc">Thick cream bathmat with a raised vertical ribbed stripe construction — deep pile, soft handfeel and high absorbency, with non-slip latex backing. Suited to high-volume programmes. A staple for lifestyle retail and upper-tier hospitality; available in coordinating colourways.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Plush Pile</span><span class="product-badge">Ribbed Texture</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -616,7 +641,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Natural Cobblestone Tufted Bathmat</h3>
           <p class="product-desc">Natural/cream tufted bathmat with an all-over raised cobblestone pebble pattern — each rounded form individually tufted for a textured surface. Dense cotton pile, high absorbency, with non-slip latex backing. Available in natural and cream colourways. Supplied to contemporary interiors and bathroom retail programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Cobblestone Tufted</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -627,7 +652,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">White & Blue Damask Tufted Bathmat</h3>
           <p class="product-desc">White bathmat with a cut-pile blue damask medallion pattern. Dense cotton pile, high absorbency, with non-slip latex backing. The blue-and-white palette suits coastal, classic and boutique interiors; alternative colourways available. Supplied to retail and hospitality bathroom ranges.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Damask Pattern</span><span class="product-badge">Cut Pile</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -638,7 +663,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Ivory Ruffle Edge Cotton Bathmat</h3>
           <p class="product-desc">Ivory flat-woven cotton bathmat with a ruffled/fringe border trim on all sides. 100% cotton, machine washable, with non-slip latex backing. Available in custom-dye colourways. Supplied to lifestyle retail, gifting and bathroom collection programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Ruffle Border</span><span class="product-badge">Flat Woven</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -649,7 +674,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Ivory Brick Grid Tufted Bathmat</h3>
           <p class="product-desc">Ivory tufted bathmat with an all-over raised brick-grid pattern — rows of individual rectangular tufted blocks for a structured surface. Dense cotton pile, high absorbency, with non-slip latex backing. Tonal ivory and coordinating colourways. Supplied to contemporary and minimalist bathroom ranges.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Brick Grid Tufted</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -660,7 +685,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Ivory Chevron Tufted Bathmat</h3>
           <p class="product-desc">Ivory bathmat with an all-over chevron/zigzag relief pattern tufted throughout. Dimensional tufting for textural depth, neutral palette, with non-slip latex backing. Dense cotton pile; coordinating colourways available. Supplied to contemporary, coastal and boutique hotel bathroom programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Chevron Tufted</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -671,7 +696,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Cream Bubble Circle Woven Bathmat</h3>
           <p class="product-desc">Plush cream bathmat with an all-over raised circular bubble pattern — large rounded tufted circles across the surface for a soft handfeel. Dense pile, high absorbency, with non-slip latex backing. Available in coordinating colourways. Supplied to lifestyle retail and upper-tier hospitality programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Woven Relief</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -682,7 +707,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Cream and Blush Brick Grid Tufted Bathmat</h3>
           <p class="product-desc">Plush cream bathmat with a tufted blush brick-grid pattern — dimensional ridges forming an offset grid. Densely tufted micropolyester pile on a non-slip latex back. Neutral palette; coordinating colourways available. Supplied to hotel and lifestyle programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Grid Tufted</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -693,7 +718,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Cream and Blush Geometric Line Tufted Bathmat</h3>
           <p class="product-desc">Cream bathmat with an asymmetric blush line motif. Densely tufted in microfibre with a non-slip latex back. Modernist palette; custom colourways to buyer spec. Supplied to design-led retailers and minimalist boutique hospitality.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Tufted Pile</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -704,7 +729,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Sand Damask Embossed Carved Bathmat</h3>
           <p class="product-desc">Tonal sand bathmat with an embossed-carved damask scroll motif worked into the pile. Plush microfibre construction, non-slip latex backing. Coordinating colourways available. Supplied to traditional, classical and country-house hospitality programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Carved Pile</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -715,7 +740,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Cream Oval Reversible Cotton Bathmat with Ruffle Trim</h3>
           <p class="product-desc">Pure cotton oval bathmat with a reversible looped/cut-pile finish and an all-around ruffle trim. 100% cotton (no synthetics), machine washable at 40°C. Available in custom-dye colourways. Supplied to French-country and English-cottage retail programmes.</p>
           <div class="product-badges"><span class="product-badge">100% Cotton</span><span class="product-badge">Reversible</span><span class="product-badge">Ruffle Trim</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -726,7 +751,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Coral Pebble Stone Woven Bathmat</h3>
           <p class="product-desc">High-pile bathmat with a chunky raised pebble texture in coral. Plush handfeel, fast drying, with a latex non-slip back. Available in coordinating colourways. Supplied to spa, wellness and bathroom retail programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Woven Relief</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -737,7 +762,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Cream Pebble Stone Woven Bathmat</h3>
           <p class="product-desc">Neutral colourway of our pebble bathmat — cream high-pile with rounded stone forms tufted throughout. Fast drying, with a latex non-slip back. Coordinates with our cream and stone bath mat programmes; available in tonal colourways.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Woven Relief</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -748,7 +773,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Dusty Rose Solid Cotton Bathmat with Double Ruffle Border</h3>
           <p class="product-desc">Solid-dyed dusty-rose pure cotton bathmat with a double-ruffle border on all four sides. Reversible cut/loop pile finish, 100% cotton, machine washable. Available in our full custom-dye colour palette.</p>
           <div class="product-badges"><span class="product-badge">100% Cotton</span><span class="product-badge">Custom Dye</span><span class="product-badge">Double Ruffle</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -759,7 +784,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Pink Tonal Stripe Cotton Bathmat with Ruched Detail</h3>
           <p class="product-desc">Tonal pink horizontal stripe cotton bathmat with three runs of ruched-ruffle detail. 100% cotton, machine washable, with a latex anti-slip back. Available in custom-dye colourways. Supplied to boutique guesthouse, lifestyle and gifting retailers.</p>
           <div class="product-badges"><span class="product-badge">100% Cotton</span><span class="product-badge">Ruched Detail</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -770,7 +795,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Natural Cream Plush Cotton Bathmat with Ribbed Border</h3>
           <p class="product-desc">Heavyweight 100% cotton bathmat in undyed natural cream — thick plush pile centre with a low ribbed-loop border on all four sides. Compatible with our undyed organic cotton GOTS programme. Custom dimensions on request.</p>
           <div class="product-badges"><span class="product-badge">GOTS Available</span><span class="product-badge">100% Cotton</span><span class="product-badge">Undyed Natural</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -781,7 +806,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Terracotta Vertical Stripe Cotton Bathmat</h3>
           <p class="product-desc">Solid-dyed terracotta cotton bathmat with vertical loop-pile stripes giving a ribbed texture. 100% cotton, anti-slip latex back, machine washable. Coordinates with our linen bath mat programmes; available in custom-dye colourways.</p>
           <div class="product-badges"><span class="product-badge">100% Cotton</span><span class="product-badge">Solid Dye</span><span class="product-badge">Loop Pile Stripe</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -792,7 +817,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Beige Waffle Dot Quick-Dry Bathmat</h3>
           <p class="product-desc">Solid beige bathmat with a quick-dry waffle-dot panel and arch motif. The textured waffle absorbs and releases water faster than standard pile constructions, with non-slip latex backing. Coordinating colourways available. Supplied to rental, boutique hotel and family bathroom programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Quick-Dry Waffle</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
@@ -803,13 +828,45 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
           <h3 class="product-name">Sage Green Arch Waffle Quick-Dry Bathmat</h3>
           <p class="product-desc">Sage colourway of our quick-dry waffle bathmat — solid sage-green ground with arch motifs and a textured waffle-dot panel. Cotton-rich blend, fast-drying construction, with a non-slip latex back. Coordinates with our sage-palette bath mat programmes.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Quick-Dry Waffle</span><span class="product-badge">Non-Slip Backing</span></div>
-          <a href="contact.html" class="product-options">Request Details →</a>
+          <a href="#enquiry" class="product-options" data-enquire>Request Details →</a>
         </div>
       </div>
 
     </div>
   </div>
 </section>
+
+<!-- INLINE_ENQUIRY -->
+<section class="ah-enq" id="enquiry">
+  <div class="ah-enq-inner">
+    <div>
+      <p class="section-label">Trade Enquiry</p>
+      <h2>Ask us about<br><em>Bath Mats &amp; Bath Rugs</em></h2>
+      <p class="lede">For retailers, wholesalers, importers and new brands. Tell us the design, size and volume you have in mind and we will come back with a costed quote and a sampling plan.</p>
+      <p class="rea">Reply within 12 working hours</p>
+      <p class="rea">Flexible MOQs, small first orders welcome</p>
+      <p class="rea">Physical samples sent at our cost</p>
+      <p class="rea">GOTS, OEKO-TEX, GRS and OCS available</p>
+    </div>
+    <form id="ah-enquiry-form" novalidate>
+      <input type="text" name="name" aria-label="Your name" placeholder="Your name*" required autocomplete="name">
+      <input type="text" name="company" aria-label="Company" placeholder="Company" autocomplete="organization">
+      <input type="email" name="email" aria-label="Email" placeholder="Email*" required autocomplete="email">
+      <input type="tel" name="phone" aria-label="Phone" placeholder="Phone" autocomplete="tel">
+      <input type="text" name="country" aria-label="Country" placeholder="Country" autocomplete="country-name">
+      <input type="text" name="product" value="Cotton bath mats and bath rugs" readonly aria-label="Product interest" style="background:#f4f1ec;color:#5C574F;">
+      <textarea name="message" aria-label="What are you sourcing?" placeholder="What are you sourcing? Sizes, quantities, timelines, certification..."></textarea>
+      <input type="text" name="company_website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent">
+        <input type="checkbox" name="consent" value="yes" required>
+        <span>I agree to Abhi Home&reg; processing my details to respond to this enquiry, as set out in our <a href="privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>. We never share your data.</span>
+      </label>
+      <button type="submit">Send Enquiry</button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+<!-- /INLINE_ENQUIRY -->
 
 <!-- SHOWER CURTAINS -->
 <section class="section" id="shower-curtains">
@@ -864,7 +921,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     <h2 class="section-title" style="margin-bottom: 32px;">Build Your Bath Programme</h2>
     <p class="section-body" style="margin: 0 auto 40px; max-width: 600px;">Request samples of our bathmat and shower curtain range, or speak to us about developing a coordinated bath collection for your brand.</p>
     <div style="display: flex; gap: 24px; justify-content: center; flex-wrap: wrap;">
-      <button class="btn-primary">Request Trade Catalogue</button>
+      <a href="contact.html" class="btn-primary" style="text-decoration:none;display:inline-block;">Request Trade Catalogue</a>
       <a href="contact.html" style="padding: 16px 36px; border: 2px solid var(--green); color: var(--green); text-decoration: none; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; font-family: 'Hanken Grotesk',system-ui,sans-serif; cursor: pointer; display: inline-block;">Contact Sales</a>
     </div>
   </div>
@@ -1085,6 +1142,59 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
   Array.prototype.forEach.call(navInner.querySelectorAll('a'),function(a){a.addEventListener('click',function(){setOpen(false);});});
   document.addEventListener('click',function(e){if(header.classList.contains('nav-open')&&!header.contains(e.target))setOpen(false);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)setOpen(false);});
+})();
+</script>
+<script id="ah-enq-js">
+(function(){
+  var f=document.getElementById("ah-enquiry-form"); if(!f) return;
+  var s=f.querySelector(".status"), btn=f.querySelector("button");
+  // One id per enquiry: a second click, a retry after a slow answer, or a lost answer carry the SAME id,
+  // so Sutra records the enquiry once. Only success, or an explicit "send as new", mints another.
+  function newSubmissionId(){try{var c=window.crypto||window.msCrypto;if(c&&c.randomUUID)return c.randomUUID();var a=new Uint8Array(16);c.getRandomValues(a);a[6]=(a[6]&0x0f)|0x40;a[8]=(a[8]&0x3f)|0x80;var h=[];for(var i=0;i<16;i++){h.push((a[i]+0x100).toString(16).slice(1));}return h.slice(0,4).join("")+"-"+h.slice(4,6).join("")+"-"+h.slice(6,8).join("")+"-"+h.slice(8,10).join("")+"-"+h.slice(10,16).join("");}catch(e){return "m"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,12)+Math.random().toString(36).slice(2,12);}}
+  var sid=newSubmissionId(), busy=false;
+  function fail(){ s.style.color="#B5302A"; s.innerHTML="Sorry, something went wrong. Please try again, or email <a href='mailto:hello@abhihome.in' style='color:var(--green);'>hello@abhihome.in</a>."; }
+  function say(text){ s.style.color="#B5302A"; s.textContent=text; }
+  // The earlier version of THIS enquiry was recorded; the edited details were not. Keep them on screen
+  // and let the visitor decide to send them as a new enquiry.
+  function changed(text){
+    say((text||"We already received an earlier version of this enquiry. Your changes have not been sent.")+" ");
+    var b=document.createElement("button"); b.type="button"; b.textContent="Send these details as a new enquiry";
+    b.style.cssText="background:none;border:0;padding:0;margin-left:4px;color:var(--green);text-decoration:underline;cursor:pointer;font:inherit;";
+    b.addEventListener("click",function(){ sid=newSubmissionId(); send(); });
+    s.appendChild(b);
+  }
+  function send(){
+    if(busy) return;
+    var fd=new FormData(f), data={}; fd.forEach(function(v,k){data[k]=v;});
+    if(data.company_website){ s.style.color="var(--green)"; s.textContent="Thank you."; f.reset(); return; }
+    data.submission_id=sid;
+    busy=true; btn.disabled=true; s.style.color="var(--gray-mid)"; s.textContent="Sending...";
+    fetch("/api/enquiry",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)})
+      .then(function(r){return r.json().catch(function(){return {success:r.ok};});})
+      .then(function(j){
+        if(j&&j.success){ if(typeof gtag==="function"){ gtag("event","generate_lead",{form_page:location.pathname,product_interest:data.product||"not set"}); } f.reset(); sid=newSubmissionId(); s.style.color="var(--green)"; s.textContent="Thank you. Your enquiry has reached our team. We will reply within 12 working hours."; return; }
+        if(j&&j.conflict){ changed(j.message); return; }
+        if(j&&j.refresh){ say(j.message||"This page is out of date. Please refresh it and send your enquiry again."); return; }
+        fail();
+      })
+      .catch(fail)
+      .finally(function(){ busy=false; btn.disabled=false; });
+  }
+  // Say what is missing before sending, so a typing slip does not look like a broken form.
+  function problem(){
+    if(!f.elements.name.value.trim()) return [f.elements.name,"Please enter your name."];
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.elements.email.value.trim())) return [f.elements.email,"Please enter a valid email address so we can reply."];
+    if(!f.elements.consent.checked) return [f.elements.consent,"Please tick the box to agree to us replying to your enquiry."];
+    return null;
+  }
+  f.addEventListener("submit",function(e){ e.preventDefault(); if(busy) return; var p=problem(); if(p){ say(p[1]); p[0].focus(); return; } send(); });
+  // "Request Details" on a product fills in that product, so the enquiry names the design.
+  Array.prototype.forEach.call(document.querySelectorAll("[data-enquire]"),function(a){
+    a.addEventListener("click",function(){
+      var c=a.closest(".product-card"), r=c&&c.querySelector(".product-ref"), n=c&&c.querySelector(".product-name");
+      if(r&&n) f.elements.product.value=r.textContent.trim()+" "+n.textContent.trim();
+    });
+  });
 })();
 </script>
 </body>
