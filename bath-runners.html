@@ -11,11 +11,9 @@
   <meta name="theme-color" content="#2D4A3E">
   <title>Bath Runner &amp; Large Bath Rug Manufacturer | Abhi Home®</title>
   <meta name="description" content="Bath runners and large bath rugs made to any size in India. Tufted, chenille and woven cotton with latex, hot melt or TPR backing. Private label.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <!-- CSS_DEFER:BEGIN -->
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@300;400;500;600;700&display=optional" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@300;400;500;600;700&display=optional" rel="stylesheet"></noscript>
 <link rel="preload" href="css/style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="css/style.css"></noscript>
 <!-- CSS_DEFER:END -->
@@ -184,7 +182,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
 .hero-headline{font-size:clamp(40px,6vw,72px);font-weight:500;line-height:1.08;color:var(--cream);margin-bottom:20px;letter-spacing:-.5px;overflow-wrap:anywhere}
 .hero-headline em{font-style:normal;color:var(--terracotta)}
 .hero-sub{font-size:clamp(16px,1.5vw,19px);letter-spacing:0;color:rgba(250,248,245,.88);margin-bottom:30px;font-weight:400}
-.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:rgba(250,248,245,.5);font-size:11px;letter-spacing:2px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:rgba(250,248,245,.5);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px}
 .scroll-hint::after{content:'';width:1px;height:36px;background:rgba(196,168,130,.6);display:block}
 @media (max-width:768px){
 .header-top{padding:12px 20px}
@@ -204,81 +202,87 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
-<style id="ah-mobile-nav">
-/* Mobile hamburger navigation - added 2026-06 */
-.nav-toggle{display:none;}
-@media (max-width:1024px){
-  header nav{position:relative;z-index:1000;display:flex;align-items:center;justify-content:flex-end;padding:8px 20px;overflow:visible;}
-  .nav-toggle{display:inline-flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;padding:8px 4px;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--charcoal);}
-  .nav-toggle-bars{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:24px;}
-  .nav-toggle-bars span{display:block;height:2px;width:24px;background:var(--green);transition:transform .3s ease,opacity .2s ease;}
-  header nav .nav-inner{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;max-width:none;margin:0;padding:0;background:var(--cream);border-top:1px solid var(--stone);box-shadow:0 14px 30px rgba(45,74,62,.16);max-height:0;opacity:0;visibility:hidden;overflow:hidden;transition:max-height .35s ease,opacity .25s ease;}
-  header.nav-open nav .nav-inner{max-height:85vh;opacity:1;visibility:visible;overflow-y:auto;}
-  header nav .nav-inner a{padding:15px 24px;border-bottom:1px solid rgba(45,74,62,.08);white-space:normal;font-size:12px;}
-  header.nav-open .nav-toggle-bars span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-  header.nav-open .nav-toggle-bars span:nth-child(2){opacity:0;}
-  header.nav-open .nav-toggle-bars span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-}
-@media (prefers-reduced-motion:reduce){.nav-toggle-bars span,header nav .nav-inner{transition:none;}}
-</style>
 <style id="ah-enq-style">
 .ah-enq{background:var(--sand);padding:72px 0;}
 .ah-enq-inner{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:0.85fr 1.15fr;gap:56px;align-items:start;}
-.ah-enq h2{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:500;color:var(--green);line-height:1.15;margin-bottom:16px;}
+.ah-enq h2{font-family:'Fraunces',serif;font-size:38px;font-weight:500;color:var(--green);line-height:1.15;margin-bottom:16px;}
 .ah-enq h2 em{font-style:italic;}
-.ah-enq .lede{font-family:'Raleway',sans-serif;font-size:15px;line-height:1.7;color:#4a4a4a;margin-bottom:22px;}
-.ah-enq .rea{font-family:'Raleway',sans-serif;font-size:13.5px;line-height:1.7;color:#4a4a4a;margin:0 0 8px;padding-left:22px;position:relative;}
+.ah-enq .lede{font-family:'Hanken Grotesk',sans-serif;font-size:15px;line-height:1.7;color:#4a4a4a;margin-bottom:22px;}
+.ah-enq .rea{font-family:'Hanken Grotesk',sans-serif;font-size:13.5px;line-height:1.7;color:#4a4a4a;margin:0 0 8px;padding-left:22px;position:relative;}
 .ah-enq .rea:before{content:"\2713";position:absolute;left:0;color:var(--terracotta);font-weight:700;}
 .ah-enq form{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
-.ah-enq input,.ah-enq select,.ah-enq textarea{width:100%;padding:13px 15px;border:1px solid #d8d2c8;background:#fff;color:var(--charcoal);font-family:'Raleway',sans-serif;font-size:14px;border-radius:2px;}
+.ah-enq input,.ah-enq select,.ah-enq textarea{width:100%;padding:13px 15px;border:1px solid #d8d2c8;background:#fff;color:var(--charcoal);font-family:'Hanken Grotesk',sans-serif;font-size:14px;border-radius:2px;}
 .ah-enq textarea{grid-column:1/-1;min-height:110px;resize:vertical;}
-.ah-enq ::placeholder{color:#8A847E;}
-.ah-enq button{grid-column:1/-1;background:var(--green);color:var(--cream);border:none;padding:16px;font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;font-family:'Raleway',sans-serif;cursor:pointer;border-radius:2px;}
+.ah-enq ::placeholder{color:#5C574F;}
+.ah-enq button{grid-column:1/-1;background:var(--green);color:var(--cream);border:none;padding:16px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;font-family:'Hanken Grotesk',sans-serif;cursor:pointer;border-radius:2px;}
 .ah-enq button:hover{background:#22392f;}
 .ah-enq button:disabled{opacity:.6;cursor:default;}
-.ah-enq .consent{grid-column:1/-1;display:flex;align-items:flex-start;gap:10px;font-family:'Raleway',sans-serif;font-size:12.5px;line-height:1.55;color:var(--gray-mid);cursor:pointer;}
+.ah-enq .consent{grid-column:1/-1;display:flex;align-items:flex-start;gap:10px;font-family:'Hanken Grotesk',sans-serif;font-size:12.5px;line-height:1.55;color:var(--gray-mid);cursor:pointer;}
 .ah-enq .consent input{width:18px;height:18px;min-width:18px;flex:0 0 auto;margin:2px 0 0;padding:0;accent-color:var(--green);cursor:pointer;}
 .ah-enq .consent a{color:var(--green);font-weight:600;text-decoration:underline;}
-.ah-enq .status{grid-column:1/-1;font-family:'Raleway',sans-serif;font-size:13.5px;margin:0;min-height:1em;}
+.ah-enq .status{grid-column:1/-1;font-family:'Hanken Grotesk',sans-serif;font-size:13.5px;margin:0;min-height:1em;}
 .ah-enq .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
 @media(max-width:900px){.ah-enq-inner{grid-template-columns:1fr;gap:32px;}.ah-enq form{grid-template-columns:1fr;}}
 </style>
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 
-<!-- ANNOUNCEMENT BAR -->
-<div class="announcement-bar">
-  Third-Generation Certified Home Textiles Manufacturer · India · <a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a> · <a href="contact.html" style="color:inherit;text-decoration:underline;">Enquire</a>
-</div>
+<div class="sh-bar">Certified manufacturer since 1965 · Private label &amp; OEM · Shipping to 22 countries<span class="sh-bar-extra"> · <a href="mailto:hello@abhihome.in">hello@abhihome.in</a></span></div>
 
 <!-- HEADER -->
-<header>
-  <div class="header-top">
-    <div class="logo"><a class="logo-link" href="index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a></div>
-    <div class="header-actions">
-      <span><a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a></span>
-      <a href="infrastructure.html">Infrastructure</a>
-      <a href="sustainability.html">Sustainability</a>
-      <a href="contact.html" class="btn-catalogue" style="text-decoration:none;">Request Trade Catalogue</a>
-    </div>
+<header class="site-header">
+  <div class="sh-row">
+    <a class="sh-logo" href="/index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a>
+    <nav class="sh-nav" id="primary-nav" aria-label="Main">
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-b">Bath Mats &amp; Rugs<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu sh-two" id="sh-m-b">
+          <li><a class="sh-all" href="/bath.html">All bath mats &amp; rugs</a></li>
+          <li><a href="/tufted-cotton-bath-mats.html">Tufted cotton</a></li>
+          <li><a href="/woven-bath-mats.html">Woven</a></li>
+          <li><a href="/reversible-cotton-bath-mats.html">Reversible</a></li>
+          <li><a href="/organic-bath-mats.html">Organic</a></li>
+          <li><a href="/kids-bath-mats.html">Kids'</a></li>
+          <li><a href="/shaped-bath-mats.html">Shaped</a></li>
+          <li><a href="/crochet-bath-mats.html">Crochet</a></li>
+          <li><a href="/chenille-bath-rugs.html">Chenille bath rugs</a></li>
+          <li><a href="/cotton-bath-rugs.html">Cotton bath rugs</a></li>
+          <li><a href="/bath-rug-sets.html">Bath rug sets</a></li>
+          <li><a href="/bath-runners.html">Runners &amp; large rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-p">Products<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-p">
+          <li><a href="/cushions.html">Cushions</a></li>
+          <li><a href="/bedding.html">Bedding</a></li>
+          <li><a href="/quilts.html">Quilts</a></li>
+          <li><a href="/throws.html">Throws &amp; blankets</a></li>
+          <li><a href="/curtains.html">Curtains</a></li>
+          <li><a href="/shower-curtains.html">Shower curtains</a></li>
+          <li><a href="/kitchen.html">Kitchen &amp; dining</a></li>
+          <li><a href="/pouffe.html">Pouffes &amp; seating</a></li>
+          <li><a href="/rugs.html">Rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-c">Company<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-c">
+          <li><a href="/about.html">About us</a></li>
+          <li><a href="/infrastructure.html">Infrastructure</a></li>
+          <li><a href="/sustainability.html">Sustainability &amp; certifications</a></li>
+          <li><a href="/carbon-footprint.html">Carbon footprint</a></li>
+          <li><a href="/jobs.html">Careers</a></li>
+        </ul>
+      </div>
+      <a class="sh-link" href="/blog/index.html">Buyer Guides</a>
+      <a class="sh-link" href="/contact.html">Contact</a>
+      <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    </nav>
+    <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    <button class="sh-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sh-bars" aria-hidden="true"></span>Menu</button>
   </div>
-  <nav>
-    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-text">Menu</span></button>
-    <div class="nav-inner" id="primary-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="bedding.html">Bedding</a>
-      <a href="cushions.html">Cushions ▾</a>
-      <a href="throws.html">Throws & Blankets</a>
-      <a href="curtains.html">Curtains</a>
-      <a href="bath.html">Bath Textiles ▾</a>
-      <a href="shower-curtains.html">Shower Curtains</a>
-      <a href="kitchen.html">Kitchen & Dining ▾</a>
-      <a href="pouffe.html">Pouffe & Seating</a>
-      <a href="rugs.html">Rugs</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </nav>
 </header>
 <nav aria-label="Breadcrumb" style="background:var(--white,#fff);border-bottom:1px solid var(--stone,#e7dfcd);"><div style="max-width:1200px;margin:0 auto;padding:11px 40px;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:0.4px;color:#8a847e;"><a href="index.html" style="color:var(--green,#2D4A3E);text-decoration:none;">Home</a><span style="margin:0 9px;color:#c9c3b8;">&rsaquo;</span><a href="bath.html" style="color:var(--green,#2D4A3E);text-decoration:none;">Bath Mats &amp; Bath Rugs</a><span style="margin:0 9px;color:#c9c3b8;">&rsaquo;</span><span style="color:#6f6a5e;">Bath Runners &amp; Large Rugs</span></div></nav>
 <!-- HERO -->
@@ -481,8 +485,8 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     <h2 class="section-title" style="margin-bottom:26px;">Start a Runner Programme</h2>
     <p class="section-body" style="margin:0 auto 40px;max-width:640px;">Send us the sizes, construction and volumes you need, and we will come back with a full-size sample plan and a costed quote.</p>
     <div style="display:flex;gap:24px;justify-content:center;flex-wrap:wrap;">
-      <a href="#enquiry" style="padding:16px 36px;border:2px solid var(--green);background:var(--green);color:#fff;text-decoration:none;font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;font-family:'Hanken Grotesk',system-ui,sans-serif;display:inline-block;">Send an Enquiry</a>
-      <a href="contact.html" style="padding:16px 36px;border:2px solid var(--green);color:var(--green);text-decoration:none;font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;font-family:'Hanken Grotesk',system-ui,sans-serif;display:inline-block;">Request Trade Catalogue</a>
+      <a href="#enquiry" class="btn-secondary">Send an Enquiry</a>
+      <a href="contact.html" class="btn-secondary">Request Trade Catalogue</a>
     </div>
   </div>
 </section>
@@ -496,24 +500,24 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
       <a href="blog/bath-mat-vs-bath-rug-formats-sets-runners.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:24px 22px;">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:500;color:var(--green);margin-bottom:10px;line-height:1.3;">Bath mat or bath rug? Formats, sets and runners</h3>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
       </a>
       <a href="blog/importing-bath-rugs-from-india-buyer-checklist.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:24px 22px;">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:500;color:var(--green);margin-bottom:10px;line-height:1.3;">Importing bath rugs from India: a buyer&#x27;s checklist</h3>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
       </a>
       <a href="blog/how-to-specify-a-cotton-bath-mat-programme.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:24px 22px;">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:500;color:var(--green);margin-bottom:10px;line-height:1.3;">How to specify a cotton bath mat programme</h3>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
       </a>
       <a href="blog/bath-mat-constructions-tufted-woven-quick-dry.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:24px 22px;">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:500;color:var(--green);margin-bottom:10px;line-height:1.3;">Tufted, woven and quick-dry compared</h3>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
       </a>
     </div>
   </div>
@@ -560,12 +564,12 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     </div>
         <!-- FOOTER TREE TICKER (compact) -->
     <div class="footer-tree-strip" style="text-align:center;padding:18px 20px;margin-bottom:34px;border:1px solid rgba(196,168,130,0.25);border-radius:4px;background:rgba(196,168,130,0.06);">
-      <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#C4A882;font-weight:600;margin-bottom:6px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px;"><path d="M12 22V10"/><path d="M12 12C8 12 5 9 5 5c4 0 7 3 7 7z"/><path d="M12 11c0-3 3-6 7-6 0 4-3 6-7 6z"/></svg>Live Tree Counter</div>
+      <div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#C4A882;font-weight:600;margin-bottom:6px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px;"><path d="M12 22V10"/><path d="M12 12C8 12 5 9 5 5c4 0 7 3 7 7z"/><path d="M12 11c0-3 3-6 7-6 0 4-3 6-7 6z"/></svg>Live Tree Counter</div>
       <div style="font-family:'Fraunces',Georgia,serif;font-size:30px;font-weight:500;color:#FAF8F5;line-height:1;letter-spacing:0.5px;">
         <span class="tree-ticker-count" data-animate="true" data-duration="1500">0</span>
         <span style="font-size:14px;color:rgba(250,248,245,0.55);letter-spacing:2px;text-transform:uppercase;margin-left:8px;">trees planted</span>
       </div>
-      <div style="font-size:11px;color:rgba(250,248,245,0.5);margin-top:6px;letter-spacing:1px;">Target <span class="tree-ticker-goal">10,000+</span> in 2026 &middot; <a href="carbon-footprint.html" style="color:#C4A882;text-decoration:none;border-bottom:1px solid rgba(196,168,130,0.4);">See our plantation programme &rarr;</a></div>
+      <div style="font-size:12px;color:rgba(250,248,245,0.5);margin-top:6px;letter-spacing:1px;">Target <span class="tree-ticker-goal">10,000+</span> in 2026 &middot; <a href="carbon-footprint.html" style="color:#C4A882;text-decoration:none;border-bottom:1px solid rgba(196,168,130,0.4);">See our plantation programme &rarr;</a></div>
     </div>
 
     <div class="footer-top">
@@ -580,11 +584,11 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <!-- LINKEDIN_LINK:BEGIN -->
         <div class="footer-social" style="margin-top:20px;display:flex;align-items:center;gap:10px;">
           <a href="https://www.linkedin.com/company/13447691/" target="_blank" rel="noopener noreferrer" aria-label="Follow Abhi Home on LinkedIn" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid rgba(196,168,130,0.4);border-radius:50%;color:#C4A882;text-decoration:none;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='#C4A882';this.style.color='#2C2C2C';" onmouseout="this.style.background='transparent';this.style.color='#C4A882';"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.452 20.452h-3.554V14.84c0-1.34-.026-3.06-1.867-3.06-1.867 0-2.153 1.458-2.153 2.963v5.71H9.324V9h3.414v1.561h.048c.476-.9 1.637-1.852 3.369-1.852 3.6 0 4.268 2.37 4.268 5.451v6.292zM5.337 7.433a2.064 2.064 0 01-2.064-2.065 2.064 2.064 0 112.064 2.065zm1.777 13.019H3.56V9h3.554v11.452zM22.227 0H1.77C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.77 24h20.454C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0h.002z"/></svg></a>
-          <span style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(196,168,130,0.9);font-weight:600;">Follow on LinkedIn</span>
+          <span style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(196,168,130,0.9);font-weight:600;">Follow on LinkedIn</span>
         </div>
         <!-- LINKEDIN_LINK:END -->
         <!-- BRAND_NOTICE -->
-        <p class="footer-notice" style="font-size: 10px; opacity: 0.7; margin-top: 14px; line-height: 1.55; letter-spacing: 0.3px;">
+        <p class="footer-notice" style="font-size: 12px; opacity: 0.7; margin-top: 14px; line-height: 1.55; letter-spacing: 0.3px;">
           Official website: <strong>www.abhihome.in</strong> &mdash; A third-generation family home-textile business in India since 1965, today trading as Abhi Home<sup>&reg;</sup> (a registered trademark). We are not affiliated with any other domain or business.
         </p>
         <!-- /BRAND_NOTICE -->
@@ -651,23 +655,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
 
 <script src="js/lightbox.js"></script>
 <script src="js/tree-ticker.js"></script>
-<script id="ah-mobile-nav-js">
-(function(){
-  var header=document.querySelector('header');
-  var toggle=header&&header.querySelector('.nav-toggle');
-  var navInner=header&&header.querySelector('.nav-inner');
-  if(!header||!toggle||!navInner)return;
-  function setOpen(open){
-    header.classList.toggle('nav-open',open);
-    toggle.setAttribute('aria-expanded',open?'true':'false');
-    toggle.setAttribute('aria-label',open?'Close menu':'Open menu');
-  }
-  toggle.addEventListener('click',function(e){e.stopPropagation();setOpen(!header.classList.contains('nav-open'));});
-  Array.prototype.forEach.call(navInner.querySelectorAll('a'),function(a){a.addEventListener('click',function(){setOpen(false);});});
-  document.addEventListener('click',function(e){if(header.classList.contains('nav-open')&&!header.contains(e.target))setOpen(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)setOpen(false);});
-})();
-</script>
+<script src="/js/site-header.js"></script>
 <script id="ah-enq-js">
 (function(){
   var f=document.getElementById("ah-enquiry-form"); if(!f) return;

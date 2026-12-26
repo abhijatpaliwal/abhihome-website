@@ -1,0 +1,96 @@
+/* ABHI HOME® shared header and small-text rules, loaded last on every page.
+ * The header markup is identical on every page: change it on all pages together.
+ */
+
+/* ── Brand fonts, served from this site. display:optional plus the preload in each
+   page keeps the layout from jumping while they load. ── */
+@font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400 600; font-display: optional; src: url('/fonts/fraunces-latin.woff2') format('woff2'); }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 300 700; font-display: optional; src: url('/fonts/hanken-grotesk-latin.woff2') format('woff2'); }
+
+/* ── Gold text: dark gold on light sections, pale gold on dark ones (WCAG AA) ── */
+body { --terracotta: #7D5E29; --gold: #94702F; }
+.sh-bar, .util-bar, .hero, .cap-strip, .cert-bar, .compliance, .sustainability-banner, .enquiry, .bharat-band,
+.cat-tile, .tile, .collection-tile, .legal-hero, .post-cta, .cf-hero, .cta-strip, .image-caption-tag, footer,
+[style*="background:var(--green"], [style*="background: var(--green"],
+[style*="background:var(--charcoal"], [style*="background: var(--charcoal"] {
+  --terracotta: #D0B78F; --gold: #D0B78F;
+}
+.product-badge { border-color: rgba(125,94,41,0.45); }
+/* Pale-gold buttons on dark panels need dark lettering */
+.post-cta a, .cta-strip .cta-btn-primary { color: #1E3329 !important; }
+
+.cert-cell span, .sust-cert-name { color: #E3CFAE; }
+.cap-label, .cert-bar-caption { color: rgba(250,248,245,0.75); }
+
+/* ── Buttons on light sections ── */
+.section .btn-primary { display: inline-block; background: #2D4A3E; border-color: #2D4A3E; color: #FAF8F5; text-decoration: none; }
+.section .btn-primary:hover { background: #1E3329; color: #FAF8F5; }
+.btn-secondary { display: inline-block; padding: 14px 30px; border: 1.5px solid #2D4A3E; border-radius: 2px; color: #2D4A3E; font: 600 14px/1.65 'Hanken Grotesk', system-ui, sans-serif; letter-spacing: 0.2px; text-decoration: none; }
+.btn-secondary:hover { background: #2D4A3E; color: #FAF8F5; }
+.hero-inner { padding-top: 56px; }
+
+/* ── Announcement bar ── */
+.sh-bar { background: #1E3329; color: #FAF8F5; text-align: center; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size: 13px; line-height: 1.5; padding: 9px 20px; }
+.sh-bar a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* ── Header ── */
+.site-header { position: sticky; top: 0; z-index: 100; background: #FAF8F5; border-bottom: 1px solid #E8E2D9; backdrop-filter: none; font-family: 'Hanken Grotesk', system-ui, sans-serif; line-height: 1.5; }
+.sh-row { max-width: 1320px; margin: 0 auto; padding: 14px 32px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.sh-logo { font-family: 'Fraunces', Georgia, serif; font-size: 24px; font-weight: 600; line-height: 1.05; letter-spacing: 0.5px; color: #2D4A3E; text-decoration: none; white-space: nowrap; }
+.sh-logo small { display: block; margin-top: 4px; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.4px; color: #5C574F; }
+.site-header .sh-nav { display: flex; align-items: center; gap: 4px; background: none; border: 0; padding: 0; overflow: visible; }
+.sh-group { position: relative; }
+.sh-link { display: inline-flex; align-items: center; gap: 7px; padding: 12px 13px; background: none; border: 0; border-radius: 2px; font: 500 15px/1.4 'Hanken Grotesk', system-ui, sans-serif; color: #23231F; text-decoration: none; white-space: nowrap; cursor: pointer; }
+.sh-link:hover, .sh-link[aria-current="page"], .sh-group.is-current > .sh-link { color: #2D4A3E; text-decoration: underline; text-decoration-color: #C4A882; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.sh-chev { width: 8px; height: 8px; margin-top: -4px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); transition: transform .2s ease-out; }
+.sh-link[aria-expanded="true"] .sh-chev { transform: translateY(4px) rotate(225deg); }
+.sh-menu { list-style: none; margin: 0; padding: 0; }
+.sh-menu a { display: block; padding: 9px 14px; font-size: 15px; color: #23231F; text-decoration: none; border-radius: 2px; }
+.sh-menu a:hover, .sh-menu a[aria-current="page"] { background: #F0E8DC; color: #1E3329; }
+.sh-menu .sh-all { font-weight: 700; color: #2D4A3E; }
+.sh-cta { display: inline-block; flex-shrink: 0; padding: 12px 20px; background: #2D4A3E; color: #FAF8F5; font-size: 15px; font-weight: 600; text-decoration: none; border-radius: 2px; white-space: nowrap; }
+.sh-cta:hover { background: #1E3329; }
+.sh-toggle { display: none; }
+.site-header a:focus-visible, .site-header button:focus-visible, .sh-bar a:focus-visible { outline: 3px solid #94702F; outline-offset: 2px; }
+
+@media (min-width: 1025px) {
+  .sh-menu { position: absolute; top: 100%; left: 0; min-width: 230px; padding: 8px; background: #FFFFFF; border: 1px solid #E8E2D9; border-radius: 3px; visibility: hidden; opacity: 0; transition: opacity .15s ease-out, visibility .15s; }
+  .sh-menu.sh-two { width: 460px; columns: 2; column-gap: 8px; }
+  .sh-menu li { break-inside: avoid; }
+  .sh-link[aria-expanded="true"] + .sh-menu, .sh-group:hover .sh-menu { visibility: visible; opacity: 1; }
+  .sh-nav .sh-cta { display: none; }
+}
+@media (max-width: 1024px) {
+  .sh-row { padding: 12px 20px; }
+  .sh-row > .sh-cta { display: none; }
+  .sh-toggle { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 0 8px 12px; background: none; border: 0; font: 600 15px/1 'Hanken Grotesk', system-ui, sans-serif; color: #23231F; cursor: pointer; }
+  .sh-bars, .sh-bars::before, .sh-bars::after { display: block; width: 24px; height: 2px; background: #2D4A3E; transition: transform .2s ease-out, background-color .2s; }
+  .sh-bars { position: relative; }
+  .sh-bars::before, .sh-bars::after { content: ''; position: absolute; left: 0; }
+  .sh-bars::before { transform: translateY(-7px); }
+  .sh-bars::after { transform: translateY(7px); }
+  .sh-open .sh-bars { background: transparent; }
+  .sh-open .sh-bars::before { transform: rotate(45deg); background: #2D4A3E; }
+  .sh-open .sh-bars::after { transform: rotate(-45deg); background: #2D4A3E; }
+  .site-header .sh-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; max-height: calc(100vh - 70px); max-height: calc(100dvh - 70px); overflow-y: auto; padding: 0 20px 20px; background: #FAF8F5; border-bottom: 1px solid #E8E2D9; }
+  .site-header.sh-open .sh-nav { display: flex; }
+  .sh-group, .sh-nav > .sh-link { border-bottom: 1px solid #E8E2D9; }
+  .sh-link { width: 100%; justify-content: space-between; padding: 15px 4px; font-size: 17px; }
+  .sh-menu { display: none; padding: 0 0 12px; }
+  .sh-link[aria-expanded="true"] + .sh-menu { display: block; }
+  .sh-menu a { padding: 11px 16px; font-size: 16px; }
+  .sh-nav .sh-cta { margin-top: 18px; padding: 15px 20px; text-align: center; font-size: 16px; }
+}
+@media (max-width: 640px) { .sh-bar-extra { display: none; } }
+@media (prefers-reduced-motion: reduce) { .sh-menu, .sh-chev, .sh-bars, .sh-bars::before, .sh-bars::after { transition: none; } }
+
+/* Anchored sections stop below the sticky header */
+[id] { scroll-margin-top: 96px; }
+
+/* The "Scroll" marker sat on top of the hero text on pages with a longer intro. */
+.scroll-hint{display:none;}
+
+/* Phone hero: the photo sits behind the full text width, so shade all of it. */
+@media (max-width:640px){
+  .hero-scrim{background:linear-gradient(180deg,rgba(20,33,27,0.5) 0%,rgba(20,33,27,0.72) 45%,rgba(20,33,27,0.78) 100%);}
+}

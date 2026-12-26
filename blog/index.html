@@ -18,9 +18,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Abhi Home Blog - Home Textile Manufacturing Insights">
   <meta name="twitter:description" content="Buyer guides, certification explainers and sourcing playbooks for international retailers.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Raleway:wght@300;400;500;600;700&display=optional" rel="stylesheet">
+  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../css/style.css">
 
   <script type="application/ld+json">
@@ -353,23 +352,6 @@
     ]
   }
   </script>
-<style id="ah-mobile-nav">
-/* Mobile hamburger navigation - added 2026-06 */
-.nav-toggle{display:none;}
-@media (max-width:1024px){
-  header nav{position:relative;z-index:1000;display:flex;align-items:center;justify-content:flex-end;padding:8px 20px;overflow:visible;}
-  .nav-toggle{display:inline-flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;padding:8px 4px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--charcoal);}
-  .nav-toggle-bars{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:24px;}
-  .nav-toggle-bars span{display:block;height:2px;width:24px;background:var(--green);transition:transform .3s ease,opacity .2s ease;}
-  header nav .nav-inner{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;max-width:none;margin:0;padding:0;background:var(--cream);border-top:1px solid var(--stone);box-shadow:0 14px 30px rgba(45,74,62,.16);max-height:0;opacity:0;visibility:hidden;overflow:hidden;transition:max-height .35s ease,opacity .25s ease;}
-  header.nav-open nav .nav-inner{max-height:85vh;opacity:1;visibility:visible;overflow-y:auto;}
-  header nav .nav-inner a{padding:15px 24px;border-bottom:1px solid rgba(45,74,62,.08);white-space:normal;font-size:12px;}
-  header.nav-open .nav-toggle-bars span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-  header.nav-open .nav-toggle-bars span:nth-child(2){opacity:0;}
-  header.nav-open .nav-toggle-bars span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-}
-@media (prefers-reduced-motion:reduce){.nav-toggle-bars span,header nav .nav-inner{transition:none;}}
-</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7V07R35FW"></script>
 <script>
@@ -380,45 +362,65 @@
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 
-<!-- ANNOUNCEMENT BAR -->
-<div class="announcement-bar">
-  Third-Generation Certified Home Textiles Manufacturer · India · <a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a> · <a href="../contact.html" style="color:inherit;text-decoration:underline;">Enquire</a>
-</div>
+<div class="sh-bar">Certified manufacturer since 1965 · Private label &amp; OEM · Shipping to 22 countries<span class="sh-bar-extra"> · <a href="mailto:hello@abhihome.in">hello@abhihome.in</a></span></div>
 
 <!-- HEADER -->
-<header>
-  <div class="header-top">
-    <div class="logo"><a class="logo-link" href="../index.html" aria-label="Abhi Home® go to home page">
-      Abhi Home&reg;
-
-    </a></div>
-    <div class="header-actions">
-      <span><a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a></span>
-      <a href="../infrastructure.html">Infrastructure</a>
-      <a href="../sustainability.html">Sustainability</a>
-      <a href="../contact.html" class="btn-catalogue" style="text-decoration:none;">Request Trade Catalogue</a>
-    </div>
+<header class="site-header">
+  <div class="sh-row">
+    <a class="sh-logo" href="/index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a>
+    <nav class="sh-nav" id="primary-nav" aria-label="Main">
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-b">Bath Mats &amp; Rugs<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu sh-two" id="sh-m-b">
+          <li><a class="sh-all" href="/bath.html">All bath mats &amp; rugs</a></li>
+          <li><a href="/tufted-cotton-bath-mats.html">Tufted cotton</a></li>
+          <li><a href="/woven-bath-mats.html">Woven</a></li>
+          <li><a href="/reversible-cotton-bath-mats.html">Reversible</a></li>
+          <li><a href="/organic-bath-mats.html">Organic</a></li>
+          <li><a href="/kids-bath-mats.html">Kids'</a></li>
+          <li><a href="/shaped-bath-mats.html">Shaped</a></li>
+          <li><a href="/crochet-bath-mats.html">Crochet</a></li>
+          <li><a href="/chenille-bath-rugs.html">Chenille bath rugs</a></li>
+          <li><a href="/cotton-bath-rugs.html">Cotton bath rugs</a></li>
+          <li><a href="/bath-rug-sets.html">Bath rug sets</a></li>
+          <li><a href="/bath-runners.html">Runners &amp; large rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-p">Products<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-p">
+          <li><a href="/cushions.html">Cushions</a></li>
+          <li><a href="/bedding.html">Bedding</a></li>
+          <li><a href="/quilts.html">Quilts</a></li>
+          <li><a href="/throws.html">Throws &amp; blankets</a></li>
+          <li><a href="/curtains.html">Curtains</a></li>
+          <li><a href="/shower-curtains.html">Shower curtains</a></li>
+          <li><a href="/kitchen.html">Kitchen &amp; dining</a></li>
+          <li><a href="/pouffe.html">Pouffes &amp; seating</a></li>
+          <li><a href="/rugs.html">Rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-c">Company<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-c">
+          <li><a href="/about.html">About us</a></li>
+          <li><a href="/infrastructure.html">Infrastructure</a></li>
+          <li><a href="/sustainability.html">Sustainability &amp; certifications</a></li>
+          <li><a href="/carbon-footprint.html">Carbon footprint</a></li>
+          <li><a href="/jobs.html">Careers</a></li>
+        </ul>
+      </div>
+      <a class="sh-link" href="/blog/index.html">Buyer Guides</a>
+      <a class="sh-link" href="/contact.html">Contact</a>
+      <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    </nav>
+    <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    <button class="sh-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sh-bars" aria-hidden="true"></span>Menu</button>
   </div>
-  <nav>
-    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-text">Menu</span></button>
-    <div class="nav-inner" id="primary-nav">
-      <a href="../index.html">Home</a>
-      <a href="../about.html">About Us</a>
-      <a href="../bedding.html">Bedding</a>
-      <a href="../cushions.html">Cushions &#9662;</a>
-      <a href="../throws.html">Throws &amp; Blankets</a>
-      <a href="../curtains.html">Curtains</a>
-      <a href="../bath.html">Bath Textiles &#9662;</a>
-      <a href="../shower-curtains.html">Shower Curtains</a>
-      <a href="../kitchen.html">Kitchen &amp; Dining &#9662;</a>
-      <a href="../pouffe.html">Pouffe &amp; Seating</a>
-      <a href="../rugs.html">Rugs</a>
-      <a href="../contact.html">Contact</a>
-    </div>
-  </nav>
 </header>
 
 <!-- HERO -->
@@ -438,393 +440,393 @@
   <div class="section-inner" style="max-width:1100px;">
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 26 November 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 26 November 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/wholesale-kids-bath-mats.html" style="color:inherit;text-decoration:none;">Wholesale kids bath mats: a private label buying guide</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to specify for wholesale kids bath mats under your brand: tufted and shaped designs, a child safety brief, backing and GOTS choices, CPSC rules and US labels.</p>
-      <a href="/blog/wholesale-kids-bath-mats.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to specify for wholesale kids bath mats under your brand: tufted and shaped designs, a child safety brief, backing and GOTS choices, CPSC rules and US labels.</p>
+      <a href="/blog/wholesale-kids-bath-mats.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 24 November 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 24 November 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/wholesale-chenille-bath-rugs.html" style="color:inherit;text-decoration:none;">Wholesale chenille bath rugs: a private label guide</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to specify for wholesale chenille bath rugs under your brand: cotton or synthetic chenille, anti-skid backings, sets and runners, wash testing, US labels and certificates.</p>
-      <a href="/blog/wholesale-chenille-bath-rugs.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to specify for wholesale chenille bath rugs under your brand: cotton or synthetic chenille, anti-skid backings, sets and runners, wash testing, US labels and certificates.</p>
+      <a href="/blog/wholesale-chenille-bath-rugs.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 19 November 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 19 November 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/cotton-bath-mats-manufacturer.html" style="color:inherit;text-decoration:none;">Cotton bath mats manufacturer: how we make them in India</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How we make cotton bath mats and bath rugs in India for private label: tufted, woven, reversible and quick-dry builds, anti-skid backings, wash testing, US labels and certificates.</p>
-      <a href="/blog/cotton-bath-mats-manufacturer.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How we make cotton bath mats and bath rugs in India for private label: tufted, woven, reversible and quick-dry builds, anti-skid backings, wash testing, US labels and certificates.</p>
+      <a href="/blog/cotton-bath-mats-manufacturer.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 17 November 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 17 November 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/wholesale-bedding.html" style="color:inherit;text-decoration:none;">Wholesale bedding: how to plan a private label range</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How to plan a wholesale bedding range for private label: sheets, duvet covers, quilts, coverlets and comforters, with fabric, sizing, US labels, certificates and samples.</p>
-      <a href="/blog/wholesale-bedding.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How to plan a wholesale bedding range for private label: sheets, duvet covers, quilts, coverlets and comforters, with fabric, sizing, US labels, certificates and samples.</p>
+      <a href="/blog/wholesale-bedding.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 12 November 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 12 November 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/shower-curtain-liner-vs-curtain.html" style="color:inherit;text-decoration:none;">Shower curtain liner vs curtain: a buyer's guide</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Shower curtain liner vs curtain for retail buyers: what each piece does, materials, when a cotton curtain needs a liner, fit, labelling, customs and sample checks.</p>
-      <a href="/blog/shower-curtain-liner-vs-curtain.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Shower curtain liner vs curtain for retail buyers: what each piece does, materials, when a cotton curtain needs a liner, fit, labelling, customs and sample checks.</p>
+      <a href="/blog/shower-curtain-liner-vs-curtain.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 10 November 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 10 November 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/wholesale-comforter-sets.html" style="color:inherit;text-decoration:none;">Wholesale comforter sets: a private label buying guide</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to specify when you source wholesale comforter sets for private label: set contents, shell fabrics, fill, stitching, sizing, US labels, certificates and sampling.</p>
-      <a href="/blog/wholesale-comforter-sets.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to specify when you source wholesale comforter sets for private label: set contents, shell fabrics, fill, stitching, sizing, US labels, certificates and sampling.</p>
+      <a href="/blog/wholesale-comforter-sets.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 5 November 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 5 November 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/wholesale-duvet-covers.html" style="color:inherit;text-decoration:none;">Wholesale duvet covers: a private label sourcing guide</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to specify when you source wholesale duvet covers for private label: fabrics, surface designs, closures, sizing by market, wash testing, US labels, certificates and sampling.</p>
-      <a href="/blog/wholesale-duvet-covers.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to specify when you source wholesale duvet covers for private label: fabrics, surface designs, closures, sizing by market, wash testing, US labels, certificates and sampling.</p>
+      <a href="/blog/wholesale-duvet-covers.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 3 November 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 3 November 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/hotel-bedspreads-suppliers.html" style="color:inherit;text-decoration:none;">Hotel bedspreads suppliers: a buyer's guide to choosing</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How a hotel purchasing team can judge a bedspread supplier: constructions, commercial laundry, sizing by bed type, US labels and customs, certificates, the brief and the quotes.</p>
-      <a href="/blog/hotel-bedspreads-suppliers.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How a hotel purchasing team can judge a bedspread supplier: constructions, commercial laundry, sizing by bed type, US labels and customs, certificates, the brief and the quotes.</p>
+      <a href="/blog/hotel-bedspreads-suppliers.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 29 October 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 29 October 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/wholesale-bathroom-rug-sets.html" style="color:inherit;text-decoration:none;">Wholesale bathroom rug sets: a private label guide</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">The four set formats, tufted, chenille, woven and reversible constructions, why matching is a dye lot problem, one backing for the whole set, contour fit, US rules and the brief to send.</p>
-      <a href="/blog/wholesale-bathroom-rug-sets.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">The four set formats, tufted, chenille, woven and reversible constructions, why matching is a dye lot problem, one backing for the whole set, contour fit, US rules and the brief to send.</p>
+      <a href="/blog/wholesale-bathroom-rug-sets.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 27 October 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 27 October 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/bath-mats-for-hotels.html" style="color:inherit;text-decoration:none;">Bath mats for hotels: how to specify and source them</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Which construction survives commercial laundry, reversible versus backed mats and slip risk, sizes and weights, US rules, wash testing before bulk and how to set up reorders that match.</p>
-      <a href="/blog/bath-mats-for-hotels.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Which construction survives commercial laundry, reversible versus backed mats and slip risk, sizes and weights, US rules, wash testing before bulk and how to set up reorders that match.</p>
+      <a href="/blog/bath-mats-for-hotels.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 20 October 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 20 October 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/wholesale-pillow-covers.html" style="color:inherit;text-decoration:none;">Wholesale pillow covers: a private label buying guide</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Square and lumbar sizes, why the cover is cut smaller than the insert, woven, tufted, embroidered and appliqué constructions, closures, AATCC testing, US labels and seasonal programs.</p>
-      <a href="/blog/wholesale-pillow-covers.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Square and lumbar sizes, why the cover is cut smaller than the insert, woven, tufted, embroidered and appliqué constructions, closures, AATCC testing, US labels and seasonal programs.</p>
+      <a href="/blog/wholesale-pillow-covers.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 20 October 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 20 October 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/wholesale-quilts.html" style="color:inherit;text-decoration:none;">Wholesale quilts: how to source a private label range</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Patchwork, box, engineered, kantha and velvet constructions, the specification that sets price, US sizing, labels and customs lines, certification and how to compare quotes.</p>
-      <a href="/blog/wholesale-quilts.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Patchwork, box, engineered, kantha and velvet constructions, the specification that sets price, US sizing, labels and customs lines, certification and how to compare quotes.</p>
+      <a href="/blog/wholesale-quilts.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 15 October 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 15 October 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/best-wholesale-bath-mat-suppliers.html" style="color:inherit;text-decoration:none;">How to choose the best wholesale bath mat supplier</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What separates a good bath mat factory from a risky one, how tufted and woven mats differ, the US flammability and labelling rules to check, and the brief to send before you order.</p>
-      <a href="/blog/best-wholesale-bath-mat-suppliers.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What separates a good bath mat factory from a risky one, how tufted and woven mats differ, the US flammability and labelling rules to check, and the brief to send before you order.</p>
+      <a href="/blog/best-wholesale-bath-mat-suppliers.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 14 October 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 14 October 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/shower-curtain-buying-guide-for-retailers.html" style="color:inherit;text-decoration:none;">Shower curtain buying guide for retailers: fabrics, sizes and headers</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Why cotton cloth beats printed film, the four constructions that carry the category, standard sizes, header and eyelet specifications, water repellent finishes and what to check when the sample hangs.</p>
-      <a href="/blog/shower-curtain-buying-guide-for-retailers.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Why cotton cloth beats printed film, the four constructions that carry the category, standard sizes, header and eyelet specifications, water repellent finishes and what to check when the sample hangs.</p>
+      <a href="/blog/shower-curtain-buying-guide-for-retailers.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 12 October 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Guide &middot; 12 October 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/importing-bath-rugs-from-india-buyer-checklist.html" style="color:inherit;text-decoration:none;">Importing bath rugs from India: a buyer's checklist</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to put in the brief, what to approve at sampling, the US and EU rules that apply to bath rugs, the documents that ship with the order, Incoterms, packing and a realistic timeline.</p>
-      <a href="/blog/importing-bath-rugs-from-india-buyer-checklist.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What to put in the brief, what to approve at sampling, the US and EU rules that apply to bath rugs, the documents that ship with the order, Incoterms, packing and a realistic timeline.</p>
+      <a href="/blog/importing-bath-rugs-from-india-buyer-checklist.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 12 October 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 12 October 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/bath-mat-vs-bath-rug-formats-sets-runners.html" style="color:inherit;text-decoration:none;">Bath mat or bath rug? How to build a range across formats, sets and runners</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What buyers mean by bath mat, bath rug, contour, set and runner, the constructions behind each, why the backing should be decided early, and how to build a bath range that is easy to reorder.</p>
-      <a href="/blog/bath-mat-vs-bath-rug-formats-sets-runners.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What buyers mean by bath mat, bath rug, contour, set and runner, the constructions behind each, why the backing should be decided early, and how to build a bath range that is easy to reorder.</p>
+      <a href="/blog/bath-mat-vs-bath-rug-formats-sets-runners.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 7 October 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 7 October 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/quilt-bedspread-buying-guide-fills-stitching-sizes.html" style="color:inherit;text-decoration:none;">Quilt and bedspread buying guide: fills, stitching and sizes</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Quilts, bedspreads, coverlets and comforters told apart, cotton wadding against polyester and recycled fibre fills, why fill weight in grams per square metre is the number that matters, hand kantha and machine quilting compared, standard sizes and the drop that really decides the cut, plus the six sample checks worth running before bulk.</p>
-      <a href="/blog/quilt-bedspread-buying-guide-fills-stitching-sizes.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Quilts, bedspreads, coverlets and comforters told apart, cotton wadding against polyester and recycled fibre fills, why fill weight in grams per square metre is the number that matters, hand kantha and machine quilting compared, standard sizes and the drop that really decides the cut, plus the six sample checks worth running before bulk.</p>
+      <a href="/blog/quilt-bedspread-buying-guide-fills-stitching-sizes.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Inside the Factory &middot; 30 September 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Inside the Factory &middot; 30 September 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/embroidery-handwork-home-textiles-what-to-specify.html" style="color:inherit;text-decoration:none;">Embroidery and handwork on home textiles: what buyers should specify</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Machine embroidery, hand work, applique and cutwork compared, what stitch density actually decides, the thread and backing choices that sit out of sight, how a drawing becomes a stitch file, placement and scale notes worth writing down, and the six things that drive the price.</p>
-      <a href="/blog/embroidery-handwork-home-textiles-what-to-specify.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Machine embroidery, hand work, applique and cutwork compared, what stitch density actually decides, the thread and backing choices that sit out of sight, how a drawing becomes a stitch file, placement and scale notes worth writing down, and the six things that drive the price.</p>
+      <a href="/blog/embroidery-handwork-home-textiles-what-to-specify.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Inside the Factory &middot; 23 September 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Inside the Factory &middot; 23 September 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/dyeing-and-printing-home-textiles-explained.html" style="color:inherit;text-decoration:none;">How colour actually gets into home textiles: dyeing and printing explained</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Fibre, yarn, piece and product dyeing compared, what reactive, pigment, vat and disperse dyes actually do, rotary screen against hand block and digital printing, why bulk shade never matches the lab dip exactly, and the colour lines worth writing into your tech pack.</p>
-      <a href="/blog/dyeing-and-printing-home-textiles-explained.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Fibre, yarn, piece and product dyeing compared, what reactive, pigment, vat and disperse dyes actually do, rotary screen against hand block and digital printing, why bulk shade never matches the lab dip exactly, and the colour lines worth writing into your tech pack.</p>
+      <a href="/blog/dyeing-and-printing-home-textiles-explained.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 16 September 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 16 September 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/rugs-from-india-handloom-tufted-flatweave-constructions.html" style="color:inherit;text-decoration:none;">Rugs from India: handloom, tufted and flatweave constructions explained</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How handloom, hand tufted, flatweave and braided rugs are actually made, and how each behaves in a real room. Cotton, wool, jute and viscose compared, standard sizes and range architecture, backings and edges, plus the four second tuft test worth doing on every sample.</p>
-      <a href="/blog/rugs-from-india-handloom-tufted-flatweave-constructions.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How handloom, hand tufted, flatweave and braided rugs are actually made, and how each behaves in a real room. Cotton, wool, jute and viscose compared, standard sizes and range architecture, backings and edges, plus the four second tuft test worth doing on every sample.</p>
+      <a href="/blog/rugs-from-india-handloom-tufted-flatweave-constructions.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 9 September 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 9 September 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/pouffes-floor-cushions-constructions-fills.html" style="color:inherit;text-decoration:none;">Handcrafted pouffes and floor cushions: constructions and fills</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Woven, tufted, knitted and patchwork constructions compared, the fill options that decide whether a pouffe stays firm or goes flat, standard shapes and seat heights, base panels and seams, and the freight case for shipping filled or unfilled.</p>
-      <a href="/blog/pouffes-floor-cushions-constructions-fills.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Woven, tufted, knitted and patchwork constructions compared, the fill options that decide whether a pouffe stays firm or goes flat, standard shapes and seat heights, base panels and seams, and the freight case for shipping filled or unfilled.</p>
+      <a href="/blog/pouffes-floor-cushions-constructions-fills.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 2 September 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 2 September 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/sustainable-home-textiles-recycled-organic-fibre-options.html" style="color:inherit;text-decoration:none;">Sustainable home textiles: recycled and organic fibre options explained</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Organic cotton, Better Cotton, recycled cotton, recycled polyester, linen, jute and wool: how each fibre behaves in bedding, cushions, throws and rugs, which product each one suits, and the paperwork that keeps the claim honest.</p>
-      <a href="/blog/sustainable-home-textiles-recycled-organic-fibre-options.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Organic cotton, Better Cotton, recycled cotton, recycled polyester, linen, jute and wool: how each fibre behaves in bedding, cushions, throws and rugs, which product each one suits, and the paperwork that keeps the claim honest.</p>
+      <a href="/blog/sustainable-home-textiles-recycled-organic-fibre-options.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 26 August 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 26 August 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/packaging-labelling-home-textiles-export.html" style="color:inherit;text-decoration:none;">Packaging and labelling home textiles for export: what buyers must specify</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Care labels, barcodes, folding methods, polybags and carton markings: the packaging decisions that belong to the buyer, what each market requires, and the one page spec sheet that keeps containers moving.</p>
-      <a href="/blog/packaging-labelling-home-textiles-export.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Care labels, barcodes, folding methods, polybags and carton markings: the packaging decisions that belong to the buyer, what each market requires, and the one page spec sheet that keeps containers moving.</p>
+      <a href="/blog/packaging-labelling-home-textiles-export.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Inside the Factory &middot; 19 August 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Inside the Factory &middot; 19 August 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/textile-sampling-lab-dips-strike-offs-pp-samples.html" style="color:inherit;text-decoration:none;">How textile sampling works: lab dips, strike-offs and PP samples explained</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What each sampling stage actually proves, why a lab dip must be dyed on your own base cloth, what to look for on a strike-off, and why the PP sample is the one approval that decides how bulk gets made.</p>
-      <a href="/blog/textile-sampling-lab-dips-strike-offs-pp-samples.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What each sampling stage actually proves, why a lab dip must be dyed on your own base cloth, what to look for on a strike-off, and why the PP sample is the one approval that decides how bulk gets made.</p>
+      <a href="/blog/textile-sampling-lab-dips-strike-offs-pp-samples.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 13 August 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 13 August 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/how-to-specify-a-cotton-bath-mat-programme.html" style="color:inherit;text-decoration:none;">How to specify a cotton bath mat programme</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Choosing construction before design, the five specifications that decide quality, how to structure sizes and SKUs, the backing decision that catches buyers out, and the three sample tests that predict most failures.</p>
-      <a href="/blog/how-to-specify-a-cotton-bath-mat-programme.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Choosing construction before design, the five specifications that decide quality, how to structure sizes and SKUs, the backing decision that catches buyers out, and the three sample tests that predict most failures.</p>
+      <a href="/blog/how-to-specify-a-cotton-bath-mat-programme.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 13 August 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 13 August 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/bath-mat-moqs-lead-times-sampling.html" style="color:inherit;text-decoration:none;">Bath mat MOQs, lead times and sampling: what to plan for</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Why MOQ is the wrong first question, what actually drives the number, a realistic four-to-five month timeline from brief to warehouse, and five things buyers can do to make sampling faster.</p>
-      <a href="/blog/bath-mat-moqs-lead-times-sampling.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Why MOQ is the wrong first question, what actually drives the number, a realistic four-to-five month timeline from brief to warehouse, and five things buyers can do to make sampling faster.</p>
+      <a href="/blog/bath-mat-moqs-lead-times-sampling.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Certification Guide &middot; 13 August 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Certification Guide &middot; 13 August 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/organic-bath-mats-gots-certification-guide.html" style="color:inherit;text-decoration:none;">Organic bath mats: what GOTS actually certifies (and the backing problem)</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What GOTS, OCS, GRS and BCI each really certify, why standard non-slip latex backing breaks organic compliance on bath mats, and the one document that proves your shipment was certified.</p>
-      <a href="/blog/organic-bath-mats-gots-certification-guide.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What GOTS, OCS, GRS and BCI each really certify, why standard non-slip latex backing breaks organic compliance on bath mats, and the one document that proves your shipment was certified.</p>
+      <a href="/blog/organic-bath-mats-gots-certification-guide.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 12 August 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 12 August 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/curtain-buying-guide-headers-linings-sizes.html" style="color:inherit;text-decoration:none;">Curtain buying guide for retailers: headers, linings and sizes</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How the header decides everything else. Pencil pleat, eyelet, pinch pleat and wave heading compared, fabric weight and drape, standard and blackout linings explained honestly, and the drop lengths and fullness ratios that make a curtain range easy to produce.</p>
-      <a href="/blog/curtain-buying-guide-headers-linings-sizes.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How the header decides everything else. Pencil pleat, eyelet, pinch pleat and wave heading compared, fabric weight and drape, standard and blackout linings explained honestly, and the drop lengths and fullness ratios that make a curtain range easy to produce.</p>
+      <a href="/blog/curtain-buying-guide-headers-linings-sizes.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 5 August 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 5 August 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/throws-blankets-yarns-weaves-weights-retail-ranges.html" style="color:inherit;text-decoration:none;">Throws and blankets: yarns, weaves and weights for retail ranges</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How throws and blankets are actually built: cotton, acrylic and wool yarns compared, waffle, cable and sherpa constructions, GSM weights and drape, fringe finishing, and the size differences that separate a sofa throw from a true blanket.</p>
-      <a href="/blog/throws-blankets-yarns-weaves-weights-retail-ranges.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How throws and blankets are actually built: cotton, acrylic and wool yarns compared, waffle, cable and sherpa constructions, GSM weights and drape, fringe finishing, and the size differences that separate a sofa throw from a true blanket.</p>
+      <a href="/blog/throws-blankets-yarns-weaves-weights-retail-ranges.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 29 July 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 29 July 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/kitchen-linen-buying-guide-tea-towels-aprons-table-linen.html" style="color:inherit;text-decoration:none;">Kitchen linen buying guide: tea towels, aprons and table linen specifications</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How to specify the hardest working category in home textiles. Tea towel weaves and GSM weights, apron fit and the hardware that fails first, table linen sizes and mitred corners, plus the wash and absorbency checks worth running on every sample.</p>
-      <a href="/blog/kitchen-linen-buying-guide-tea-towels-aprons-table-linen.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How to specify the hardest working category in home textiles. Tea towel weaves and GSM weights, apron fit and the hardware that fails first, table linen sizes and mitred corners, plus the wash and absorbency checks worth running on every sample.</p>
+      <a href="/blog/kitchen-linen-buying-guide-tea-towels-aprons-table-linen.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 22 July 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 22 July 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/bath-mat-constructions-tufted-woven-quick-dry.html" style="color:inherit;text-decoration:none;">Bath mat constructions: tufted, woven and quick-dry explained</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How tufted, woven and quick-dry bath mats are actually built, and how each behaves underfoot and in the wash. Pile height and density, backings and anti-slip, GSM weights, standard sizes, and the soak and wash test worth running on every sample.</p>
-      <a href="/blog/bath-mat-constructions-tufted-woven-quick-dry.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How tufted, woven and quick-dry bath mats are actually built, and how each behaves underfoot and in the wash. Pile height and density, backings and anti-slip, GSM weights, standard sizes, and the soak and wash test worth running on every sample.</p>
+      <a href="/blog/bath-mat-constructions-tufted-woven-quick-dry.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 18 July 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 18 July 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/bed-linen-fabric-guide-thread-count-gsm-weaves.html" style="color:inherit;text-decoration:none;">Bed linen fabric guide: thread count, GSM and weaves explained for buyers</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What thread count really measures and how the number gets inflated, why GSM is the weight figure buyers should always specify, and how percale, sateen, twill and dobby weaves behave at retail. Ends with a fabric specification you can test against.</p>
-      <a href="/blog/bed-linen-fabric-guide-thread-count-gsm-weaves.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What thread count really measures and how the number gets inflated, why GSM is the weight figure buyers should always specify, and how percale, sateen, twill and dobby weaves behave at retail. Ends with a fabric specification you can test against.</p>
+      <a href="/blog/bed-linen-fabric-guide-thread-count-gsm-weaves.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 12 July 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 12 July 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/cushion-cover-buying-guide-for-retailers.html" style="color:inherit;text-decoration:none;">Cushion cover buying guide for retailers: fabrics, constructions and sizes</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Base fabrics, prints, embroidery and tufting, standard retail sizes, closures and fit. These are the decisions that make a cushion range look generous on the shelf while staying disciplined to produce. The companion piece to our cushion filling guide.</p>
-      <a href="/blog/cushion-cover-buying-guide-for-retailers.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Base fabrics, prints, embroidery and tufting, standard retail sizes, closures and fit. These are the decisions that make a cushion range look generous on the shelf while staying disciplined to produce. The companion piece to our cushion filling guide.</p>
+      <a href="/blog/cushion-cover-buying-guide-for-retailers.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Inside the Factory &middot; 12 July 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Inside the Factory &middot; 12 July 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/home-textile-quality-control-explained.html" style="color:inherit;text-decoration:none;">How quality control actually works inside a home textile factory</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Fabric checks, inline inspection, metal detection, the final AQL inspection and lab testing. The full quality chain from loom to loaded carton, explained stage by stage, plus how to use third-party inspectors well.</p>
-      <a href="/blog/home-textile-quality-control-explained.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Fabric checks, inline inspection, metal detection, the final AQL inspection and lab testing. The full quality chain from loom to loaded carton, explained stage by stage, plus how to use third-party inspectors well.</p>
+      <a href="/blog/home-textile-quality-control-explained.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Playbook &middot; 16 June 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Playbook &middot; 16 June 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/fob-vs-cif-vs-ddp-textile-imports.html" style="color:inherit;text-decoration:none;">FOB vs CIF vs DDP: Incoterms explained for textile importers</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What each Incoterm actually means for a home textile buyer &mdash; who carries the cost, the risk and the control at every stage from the Indian port to your door &mdash; and a simple way to choose FOB, CIF or DDP for your next order.</p>
-      <a href="/blog/fob-vs-cif-vs-ddp-textile-imports.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What each Incoterm actually means for a home textile buyer &mdash; who carries the cost, the risk and the control at every stage from the Indian port to your door &mdash; and a simple way to choose FOB, CIF or DDP for your next order.</p>
+      <a href="/blog/fob-vs-cif-vs-ddp-textile-imports.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Playbook &middot; 16 June 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Playbook &middot; 16 June 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/home-textile-lead-times-explained.html" style="color:inherit;text-decoration:none;">Home textile lead times explained: sampling to delivered container</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">A realistic timeline from first sample to delivered container &mdash; development, bulk production and ocean transit by destination &mdash; plus what really drives delays and how to plan your buy around them.</p>
-      <a href="/blog/home-textile-lead-times-explained.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">A realistic timeline from first sample to delivered container &mdash; development, bulk production and ocean transit by destination &mdash; plus what really drives delays and how to plan your buy around them.</p>
+      <a href="/blog/home-textile-lead-times-explained.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Playbook &middot; 16 June 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Playbook &middot; 16 June 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/how-moqs-work-sourcing-home-textiles-india.html" style="color:inherit;text-decoration:none;">How MOQs really work when sourcing home textiles from India</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What a minimum order quantity actually depends on, why it's set per fabric and colour rather than per order, and how to keep a first programme small and flexible without overpaying.</p>
-      <a href="/blog/how-moqs-work-sourcing-home-textiles-india.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">What a minimum order quantity actually depends on, why it's set per fabric and colour rather than per order, and how to keep a first programme small and flexible without overpaying.</p>
+      <a href="/blog/how-moqs-work-sourcing-home-textiles-india.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Certifications Explained &middot; 16 June 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Certifications Explained &middot; 16 June 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/gots-organic-cotton-what-buyers-should-verify.html" style="color:inherit;text-decoration:none;">GOTS organic cotton: what buyers should verify before they order</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How to tell a real GOTS organic cotton claim from greenwashing &mdash; scope certificates, transaction certificates, the logo and labelling rules, and the checks to run before you place an order.</p>
-      <a href="/blog/gots-organic-cotton-what-buyers-should-verify.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">How to tell a real GOTS organic cotton claim from greenwashing &mdash; scope certificates, transaction certificates, the logo and labelling rules, and the checks to run before you place an order.</p>
+      <a href="/blog/gots-organic-cotton-what-buyers-should-verify.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 16 June 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Product Guide &middot; 16 June 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/cushion-filling-guide-for-retailers.html" style="color:inherit;text-decoration:none;">Cushion filling guide for retailers: choosing the right insert</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Feather and down, polyester fibre, foam and recycled fills compared &mdash; how each feels, performs, certifies and prices &mdash; so you can spec the right insert for your cushion range.</p>
-      <a href="/blog/cushion-filling-guide-for-retailers.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Feather and down, polyester fibre, foam and recycled fills compared &mdash; how each feels, performs, certifies and prices &mdash; so you can spec the right insert for your cushion range.</p>
+      <a href="/blog/cushion-filling-guide-for-retailers.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Private Label Guide &middot; Updated 25 December 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Private Label Guide &middot; Updated 25 December 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/private-label-home-textile-development-explained.html" style="color:inherit;text-decoration:none;">Private label home textiles: a guide for new brands and retailers</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">For new brands and retailers: who decides what, what the law can expect once your name is on the label, a sample cotton bath mat brief to copy, and the approvals that protect your order.</p>
-      <a href="/blog/private-label-home-textile-development-explained.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">For new brands and retailers: who decides what, what the law can expect once your name is on the label, a sample cotton bath mat brief to copy, and the approvals that protect your order.</p>
+      <a href="/blog/private-label-home-textile-development-explained.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 5 May 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Buyer Guide &middot; 5 May 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/what-to-look-for-in-an-indian-home-textile-manufacturer.html" style="color:inherit;text-decoration:none;">What to look for in an Indian home textile manufacturer in 2026</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">A first-time importer's framework for evaluating Indian home textile manufacturers &mdash; vertical integration, certifications, audit history and the questions that separate trading houses from real OEMs. Written from inside a third-generation Indian manufacturing facility.</p>
-      <a href="/blog/what-to-look-for-in-an-indian-home-textile-manufacturer.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">A first-time importer's framework for evaluating Indian home textile manufacturers &mdash; vertical integration, certifications, audit history and the questions that separate trading houses from real OEMs. Written from inside a third-generation Indian manufacturing facility.</p>
+      <a href="/blog/what-to-look-for-in-an-indian-home-textile-manufacturer.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Certifications Explained &middot; 5 May 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Certifications Explained &middot; 5 May 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/oeko-tex-vs-gots-vs-grs-explained.html" style="color:inherit;text-decoration:none;">OEKO-TEX vs GOTS vs GRS &mdash; what each certification actually proves</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Three of the most-requested textile certifications, explained without the marketing gloss. What each one tests, what it does NOT guarantee, when buyers should ask for it, and what audit documentation should accompany a shipment.</p>
-      <a href="/blog/oeko-tex-vs-gots-vs-grs-explained.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">Three of the most-requested textile certifications, explained without the marketing gloss. What each one tests, what it does NOT guarantee, when buyers should ask for it, and what audit documentation should accompany a shipment.</p>
+      <a href="/blog/oeko-tex-vs-gots-vs-grs-explained.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
     <article style="background:#fff;border-top:3px solid var(--green);padding:40px 36px;margin-bottom:32px;box-shadow:0 4px 16px rgba(45,74,62,0.06);">
-      <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Playbook &middot; 5 May 2026</p>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:14px;">Sourcing Playbook &middot; 5 May 2026</p>
+      <h2 style="font-family:'Fraunces',serif;font-size:32px;font-weight:500;color:var(--green);margin-bottom:14px;line-height:1.2;">
         <a href="/blog/sourcing-home-textiles-from-india-buyers-guide.html" style="color:inherit;text-decoration:none;">Sourcing home textiles from India: a buyer's guide to MOQs, lead times and incoterms</a>
       </h2>
-      <p style="font-family:'Raleway',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">The operational details first-time importers underestimate &mdash; sample stages, production lead times, ocean transit windows by destination port, FOB vs CIF vs DDP trade-offs, and how compliance documentation should accompany each shipment.</p>
-      <a href="/blog/sourcing-home-textiles-from-india-buyers-guide.html" style="font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
+      <p style="font-family:'Hanken Grotesk',sans-serif;font-size:15px;color:#4a4a4a;line-height:1.7;margin-bottom:18px;">The operational details first-time importers underestimate &mdash; sample stages, production lead times, ocean transit windows by destination port, FOB vs CIF vs DDP trade-offs, and how compliance documentation should accompany each shipment.</p>
+      <a href="/blog/sourcing-home-textiles-from-india-buyers-guide.html" style="font-family:'Hanken Grotesk',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green);text-decoration:none;font-weight:700;">Read full post &rarr;</a>
     </article>
 
-    <p style="text-align:center;font-family:'Raleway',sans-serif;font-size:13px;color:#888;margin-top:48px;">More posts coming soon.</p>
+    <p style="text-align:center;font-family:'Hanken Grotesk',sans-serif;font-size:13px;color:#5C574F;margin-top:48px;">More posts coming soon.</p>
 
   </div>
 </section>
@@ -834,26 +836,26 @@
   <div class="section-inner" style="text-align:center;max-width:680px;">
     <p class="section-label" style="color:rgba(255,255,255,0.7);">Ready to Source from India?</p>
     <h2 class="section-title" style="color:#fff;">Get a <em style="color:#fff;">Trade Catalogue</em></h2>
-    <p style="font-family:'Raleway',sans-serif;font-size:16px;color:rgba(255,255,255,0.85);line-height:1.7;margin:20px auto 36px;">Tell us about your programme &mdash; product category, target volumes, retail price, sustainability requirements &mdash; and we'll respond within 12 working hours.</p>
-    <a href="../contact.html" style="display:inline-block;padding:16px 32px;background:var(--terracotta);color:#fff;text-decoration:none;font-family:'Raleway',sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700;">Contact the team &rarr;</a>
+    <p style="font-family:'Hanken Grotesk',sans-serif;font-size:16px;color:rgba(255,255,255,0.85);line-height:1.7;margin:20px auto 36px;">Tell us about your programme &mdash; product category, target volumes, retail price, sustainability requirements &mdash; and we'll respond within 12 working hours.</p>
+    <a href="../contact.html" style="display:inline-block;padding:16px 32px;background:var(--terracotta);color:#1E3329;text-decoration:none;font-family:'Hanken Grotesk',sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700;">Contact the team &rarr;</a>
   </div>
 </section>
 
 <footer style="background:#1a2d26;color:rgba(255,255,255,0.6);padding:48px 0 32px;">
-  <div class="section-inner" style="text-align:center;font-family:'Raleway',sans-serif;font-size:13px;">
+  <div class="section-inner" style="text-align:center;font-family:'Hanken Grotesk',sans-serif;font-size:13px;">
     <!-- FOOTER TREE TICKER (compact) -->
     <div class="footer-tree-strip" style="text-align:center;padding:18px 20px;margin:0 auto 28px;max-width:520px;border:1px solid rgba(196,168,130,0.25);border-radius:4px;background:rgba(196,168,130,0.06);">
-      <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#C4A882;font-weight:600;margin-bottom:6px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px;"><path d="M12 22V10"/><path d="M12 12C8 12 5 9 5 5c4 0 7 3 7 7z"/><path d="M12 11c0-3 3-6 7-6 0 4-3 6-7 6z"/></svg>Live Tree Counter</div>
-      <div style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:500;color:#FAF8F5;line-height:1;letter-spacing:0.5px;">
+      <div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#C4A882;font-weight:600;margin-bottom:6px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px;"><path d="M12 22V10"/><path d="M12 12C8 12 5 9 5 5c4 0 7 3 7 7z"/><path d="M12 11c0-3 3-6 7-6 0 4-3 6-7 6z"/></svg>Live Tree Counter</div>
+      <div style="font-family:'Fraunces',serif;font-size:28px;font-weight:500;color:#FAF8F5;line-height:1;letter-spacing:0.5px;">
         <span class="tree-ticker-count" data-animate="true" data-duration="1500">0</span>
         <span style="font-size:13px;color:rgba(250,248,245,0.55);letter-spacing:2px;text-transform:uppercase;margin-left:6px;">trees planted</span>
       </div>
-      <div style="font-size:11px;color:rgba(250,248,245,0.5);margin-top:6px;letter-spacing:1px;">Target <span class="tree-ticker-goal">10,000+</span> in 2026 &middot; <a href="../carbon-footprint.html" style="color:#C4A882;text-decoration:none;border-bottom:1px solid rgba(196,168,130,0.4);">See our plantation programme &rarr;</a></div>
+      <div style="font-size:12px;color:rgba(250,248,245,0.7);margin-top:6px;letter-spacing:1px;">Target <span class="tree-ticker-goal">10,000+</span> in 2026 &middot; <a href="../carbon-footprint.html" style="color:#C4A882;text-decoration:none;border-bottom:1px solid rgba(196,168,130,0.4);">See our plantation programme &rarr;</a></div>
     </div>
       <!-- ADDRESS_STRIP:BEGIN -->
   <p style="font-size:12px;line-height:1.8;opacity:0.7;max-width:760px;margin:22px auto;padding:18px 0;border-top:1px solid rgba(196,168,130,0.22);border-bottom:1px solid rgba(196,168,130,0.22);">
-    <strong style="letter-spacing:2px;text-transform:uppercase;font-size:9.5px;color:#C4A882;">Corporate Office &amp; Showroom</strong><br>E-93, Sector 63, Noida-201301, Uttar Pradesh, Bharat (India)<br><br>
-    <strong style="letter-spacing:2px;text-transform:uppercase;font-size:9.5px;color:#C4A882;">Manufacturing Facility</strong><br>Plot 24, Sector 25 Part 2, HUDA, Panipat-132103. Haryana. Bharat(India)<br><br>
+    <strong style="letter-spacing:1.5px;text-transform:uppercase;font-size:12px;color:#C4A882;">Corporate Office &amp; Showroom</strong><br>E-93, Sector 63, Noida-201301, Uttar Pradesh, Bharat (India)<br><br>
+    <strong style="letter-spacing:1.5px;text-transform:uppercase;font-size:12px;color:#C4A882;">Manufacturing Facility</strong><br>Plot 24, Sector 25 Part 2, HUDA, Panipat-132103. Haryana. Bharat(India)<br><br>
     +91-981-793-1900
   </p>
   <!-- ADDRESS_STRIP:END -->
@@ -872,22 +874,6 @@
 </footer>
 
 <script src="../js/tree-ticker.js"></script>
-<script id="ah-mobile-nav-js">
-(function(){
-  var header=document.querySelector('header');
-  var toggle=header&&header.querySelector('.nav-toggle');
-  var navInner=header&&header.querySelector('.nav-inner');
-  if(!header||!toggle||!navInner)return;
-  function setOpen(open){
-    header.classList.toggle('nav-open',open);
-    toggle.setAttribute('aria-expanded',open?'true':'false');
-    toggle.setAttribute('aria-label',open?'Close menu':'Open menu');
-  }
-  toggle.addEventListener('click',function(e){e.stopPropagation();setOpen(!header.classList.contains('nav-open'));});
-  Array.prototype.forEach.call(navInner.querySelectorAll('a'),function(a){a.addEventListener('click',function(){setOpen(false);});});
-  document.addEventListener('click',function(e){if(header.classList.contains('nav-open')&&!header.contains(e.target))setOpen(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)setOpen(false);});
-})();
-</script>
+<script src="/js/site-header.js"></script>
 </body>
 </html>

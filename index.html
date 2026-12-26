@@ -10,9 +10,8 @@
   <meta name="description" content="Certified Indian home textile manufacturer — cotton bath mats, bath rugs and cushion covers, plus bedding, kitchen and throws. GOTS &amp; OEKO-TEX certified.">
   <meta property="og:title" content="Home Textile Manufacturer & Exporter | Abhi Home®">
   <meta property="og:description" content="Certified Indian home textile manufacturer — cotton bath mats, bath rugs and cushion covers, plus bedding, kitchen and throws. GOTS &amp; OEKO-TEX certified.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@300;400;500;600;700&display=optional" rel="stylesheet">
+  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="images/home/hero.webp" fetchpriority="high">
   <style>
 /* Hallmark · macrostructure: Editorial Lookbook · tone: capable / premium-value B2B · anchor hue: forest-green
@@ -73,7 +72,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(250,248,245,0.92);backd
 .nav-toggle{display:none;}
 .mainnav-cta{display:none;}
 .wordmark{font-family:var(--font-display);font-size:24px;font-weight:600;color:var(--green);letter-spacing:0.5px;text-decoration:none;line-height:1;}
-.wordmark small{display:block;font-family:var(--font-body);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gray-mid);font-weight:500;margin-top:3px;}
+.wordmark small{display:block;font-family:var(--font-body);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gray-mid);font-weight:500;margin-top:3px;}
 .mainnav{display:flex;gap:30px;font-size:14.5px;font-weight:500;}
 .mainnav a{text-decoration:none;color:var(--charcoal);padding-bottom:2px;border-bottom:1.5px solid transparent;transition:border-color .2s var(--ease-out),color .2s;}
 .mainnav a:hover{color:var(--green);border-color:var(--terracotta);}
@@ -100,7 +99,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(250,248,245,0.92);backd
 /* ── capability strip ── */
 .cap-strip{background:var(--green-deep);padding:26px 40px;}
 .cap-inner{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;justify-content:center;gap:14px 30px;flex-wrap:wrap;}
-.cap-label{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(250,248,245,0.5);font-weight:500;width:100%;text-align:center;margin-bottom:4px;}
+.cap-label{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(250,248,245,0.5);font-weight:500;width:100%;text-align:center;margin-bottom:4px;}
 .cap-item{font-size:13px;letter-spacing:0.5px;color:var(--terracotta);font-weight:600;}
 .cap-dot{color:rgba(196,168,130,0.35);}
 
@@ -131,7 +130,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(250,248,245,0.92);backd
 .split.rev{grid-template-columns:1.05fr 0.95fr;}
 .split-media{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:3px;background:var(--green-light);}
 .split-media img{width:100%;height:100%;object-fit:cover;}
-.media-tag{position:absolute;left:0;bottom:24px;background:var(--green);color:var(--cream);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;padding:8px 18px;}
+.media-tag{position:absolute;left:0;bottom:24px;background:var(--green);color:var(--cream);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;padding:8px 18px;}
 .split-text h2{font-size:clamp(30px,3.4vw,46px);max-width:16ch;margin-bottom:var(--space-md);}
 .split-text p+p{margin-top:var(--space-sm);}
 .text-link{display:inline-block;margin-top:var(--space-md);font-weight:600;font-size:15px;color:var(--green);text-decoration:none;border-bottom:2px solid var(--terracotta);padding-bottom:3px;}
@@ -151,7 +150,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(250,248,245,0.92);backd
 .tile:hover img{transform:scale(1.04);}
 .tile-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,33,27,0.92) 0%,rgba(20,33,27,0.45) 40%,rgba(20,33,27,0) 72%);}
 .tile-body{position:absolute;left:0;right:0;bottom:0;padding:26px;color:var(--cream);}
-.tile-kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--terracotta);font-weight:600;margin-bottom:6px;}
+.tile-kicker{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:600;margin-bottom:6px;}
 .tile-body h3{font-family:var(--font-display);font-size:clamp(20px,2vw,28px);font-weight:500;color:var(--cream);line-height:1.15;margin-bottom:6px;}
 .tile-sub{font-size:13.5px;color:rgba(250,248,245,0.82);line-height:1.5;max-width:42ch;}
 .tile-more{display:inline-block;margin-top:12px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:600;}
@@ -181,7 +180,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(250,248,245,0.92);backd
 .lcard{display:block;text-decoration:none;background:var(--white);border-top:2px solid var(--green);padding:24px 22px;transition:transform .2s var(--ease-out),box-shadow .2s;}
 .lcard.alt{border-top-color:var(--terracotta);}
 .lcard:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(45,74,62,0.12);}
-.lcard .lk{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;}
+.lcard .lk{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;}
 .lcard h3{font-family:var(--font-display);font-size:20px;font-weight:500;color:var(--green);line-height:1.25;margin-bottom:6px;}
 .lcard p{font-size:13.5px;color:var(--gray-mid);}
 .grid-foot{margin-top:var(--space-lg);font-size:14px;color:var(--gray-mid);}
@@ -195,7 +194,7 @@ header{position:sticky;top:0;z-index:100;background:rgba(250,248,245,0.92);backd
 .enquiry .sub2{font-size:13px;letter-spacing:0.5px;color:rgba(250,248,245,0.55);margin-bottom:var(--space-lg);}
 #enquiry-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
 #enquiry-form input,#enquiry-form select,#enquiry-form textarea{width:100%;padding:14px 15px;border:1px solid rgba(250,248,245,0.22);background:rgba(250,248,245,0.97);color:var(--charcoal);font-family:var(--font-body);font-size:15px;border-radius:2px;}
-#enquiry-form ::placeholder{color:#8A847E;}
+#enquiry-form ::placeholder{color:#5C574F;}
 #enquiry-form textarea{grid-column:1/-1;resize:vertical;}
 #enquiry-form button{grid-column:1/-1;background:var(--cream);color:var(--green);border:none;padding:16px;font-size:14px;letter-spacing:1px;font-weight:700;font-family:var(--font-body);cursor:pointer;border-radius:2px;transition:background .2s,color .2s;}
 #enquiry-form button:hover{background:var(--terracotta);}
@@ -210,12 +209,12 @@ header{position:sticky;top:0;z-index:100;background:rgba(250,248,245,0.92);backd
 footer{background:var(--charcoal);color:var(--cream);padding:var(--space-lg) 40px var(--space-lg);}
 .footer-inner{max-width:var(--maxw);margin:0 auto;}
 .footer-certs{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:var(--space-lg);border-bottom:1px solid rgba(250,248,245,0.12);}
-.footer-cert{font-size:11px;letter-spacing:0.8px;text-transform:uppercase;color:rgba(250,248,245,0.62);border:1px solid rgba(250,248,245,0.16);padding:6px 12px;border-radius:2px;}
+.footer-cert{font-size:12px;letter-spacing:0.8px;text-transform:uppercase;color:rgba(250,248,245,0.62);border:1px solid rgba(250,248,245,0.16);padding:6px 12px;border-radius:2px;}
 .tree-strip{text-align:center;padding:18px 20px;margin:var(--space-lg) 0;border:1px solid rgba(196,168,130,0.25);border-radius:4px;background:rgba(196,168,130,0.06);}
-.tree-strip .tl{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:600;margin-bottom:6px;}
+.tree-strip .tl{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:600;margin-bottom:6px;}
 .tree-strip .tn{font-family:var(--font-display);font-size:30px;font-weight:500;color:var(--cream);line-height:1;}
 .tree-strip .tn small{font-family:var(--font-body);font-size:14px;color:rgba(250,248,245,0.55);letter-spacing:2px;text-transform:uppercase;margin-left:8px;}
-.tree-strip .tg{font-size:11px;color:rgba(250,248,245,0.5);margin-top:6px;letter-spacing:0.5px;}
+.tree-strip .tg{font-size:12px;color:rgba(250,248,245,0.5);margin-top:6px;letter-spacing:0.5px;}
 .tree-strip .tg a{color:var(--terracotta);text-decoration:none;border-bottom:1px solid rgba(196,168,130,0.4);}
 .footer-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr;gap:var(--space-lg);padding:var(--space-lg) 0;}
 .footer-brand .wordmark{color:var(--cream);}
@@ -227,8 +226,8 @@ footer{background:var(--charcoal);color:var(--cream);padding:var(--space-lg) 40p
 .footer-social{margin-top:18px;display:flex;align-items:center;gap:10px;}
 .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid rgba(196,168,130,0.4);border-radius:50%;color:var(--terracotta);text-decoration:none;transition:background .2s,color .2s;}
 .footer-social a:hover{background:var(--terracotta);color:var(--charcoal);}
-.footer-social span{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(196,168,130,0.9);font-weight:600;}
-.footer-notice{font-size:11px;opacity:0.65;margin-top:var(--space-md);line-height:1.55;max-width:50ch;}
+.footer-social span{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(196,168,130,0.9);font-weight:600;}
+.footer-notice{font-size:12px;opacity:0.65;margin-top:var(--space-md);line-height:1.55;max-width:50ch;}
 .footer-col h4{font-family:var(--font-body);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:var(--space-md);}
 .footer-col ul{list-style:none;}
 .footer-col li{margin-bottom:10px;}
@@ -504,25 +503,64 @@ footer{background:var(--charcoal);color:var(--cream);padding:var(--space-lg) 40p
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
   <script defer src="/_vercel/speed-insights/script.js"></script>
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 
-<!-- UTILITY BAR -->
-<div class="util-bar">Certified manufacturer since <strong>1965</strong> · Private label &amp; OEM · Shipping to 22 countries</div>
+<div class="sh-bar">Certified manufacturer since 1965 · Private label &amp; OEM · Shipping to 22 countries<span class="sh-bar-extra"> · <a href="mailto:hello@abhihome.in">hello@abhihome.in</a></span></div>
 
 <!-- HEADER -->
-<header>
-  <div class="masthead">
-    <a class="wordmark" href="index.html">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a>
-    <nav class="mainnav" id="primary-nav">
-      <a href="#collections">Range</a>
-      <a href="#capability">Capability</a>
-      <a href="sustainability.html">Certifications</a>
-      <a href="about.html">Company</a>
-      <a href="#enquiry" class="mainnav-cta">Request a catalogue</a>
+<header class="site-header">
+  <div class="sh-row">
+    <a class="sh-logo" href="/index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a>
+    <nav class="sh-nav" id="primary-nav" aria-label="Main">
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-b">Bath Mats &amp; Rugs<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu sh-two" id="sh-m-b">
+          <li><a class="sh-all" href="/bath.html">All bath mats &amp; rugs</a></li>
+          <li><a href="/tufted-cotton-bath-mats.html">Tufted cotton</a></li>
+          <li><a href="/woven-bath-mats.html">Woven</a></li>
+          <li><a href="/reversible-cotton-bath-mats.html">Reversible</a></li>
+          <li><a href="/organic-bath-mats.html">Organic</a></li>
+          <li><a href="/kids-bath-mats.html">Kids'</a></li>
+          <li><a href="/shaped-bath-mats.html">Shaped</a></li>
+          <li><a href="/crochet-bath-mats.html">Crochet</a></li>
+          <li><a href="/chenille-bath-rugs.html">Chenille bath rugs</a></li>
+          <li><a href="/cotton-bath-rugs.html">Cotton bath rugs</a></li>
+          <li><a href="/bath-rug-sets.html">Bath rug sets</a></li>
+          <li><a href="/bath-runners.html">Runners &amp; large rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-p">Products<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-p">
+          <li><a href="/cushions.html">Cushions</a></li>
+          <li><a href="/bedding.html">Bedding</a></li>
+          <li><a href="/quilts.html">Quilts</a></li>
+          <li><a href="/throws.html">Throws &amp; blankets</a></li>
+          <li><a href="/curtains.html">Curtains</a></li>
+          <li><a href="/shower-curtains.html">Shower curtains</a></li>
+          <li><a href="/kitchen.html">Kitchen &amp; dining</a></li>
+          <li><a href="/pouffe.html">Pouffes &amp; seating</a></li>
+          <li><a href="/rugs.html">Rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-c">Company<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-c">
+          <li><a href="/about.html">About us</a></li>
+          <li><a href="/infrastructure.html">Infrastructure</a></li>
+          <li><a href="/sustainability.html">Sustainability &amp; certifications</a></li>
+          <li><a href="/carbon-footprint.html">Carbon footprint</a></li>
+          <li><a href="/jobs.html">Careers</a></li>
+        </ul>
+      </div>
+      <a class="sh-link" href="/blog/index.html">Buyer Guides</a>
+      <a class="sh-link" href="/contact.html">Contact</a>
+      <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
     </nav>
-    <a href="#enquiry" class="btn btn-solid masthead-cta">Request a catalogue</a>
-    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-text">Menu</span></button>
+    <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    <button class="sh-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sh-bars" aria-hidden="true"></span>Menu</button>
   </div>
 </header>
 
@@ -1006,19 +1044,7 @@ footer{background:var(--charcoal);color:var(--cream);padding:var(--space-lg) 40p
   f.addEventListener("submit",function(e){ e.preventDefault(); send(); });
 })();
 </script>
-<script id="ah-mobile-nav-js">
-(function(){
-  var header=document.querySelector('header');
-  var toggle=header&&header.querySelector('.nav-toggle');
-  var nav=header&&header.querySelector('.mainnav');
-  if(!header||!toggle||!nav)return;
-  function setOpen(open){header.classList.toggle('nav-open',open);toggle.setAttribute('aria-expanded',open?'true':'false');toggle.setAttribute('aria-label',open?'Close menu':'Open menu');}
-  toggle.addEventListener('click',function(e){e.stopPropagation();setOpen(!header.classList.contains('nav-open'));});
-  Array.prototype.forEach.call(nav.querySelectorAll('a'),function(a){a.addEventListener('click',function(){setOpen(false);});});
-  document.addEventListener('click',function(e){if(header.classList.contains('nav-open')&&!header.contains(e.target))setOpen(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)setOpen(false);});
-})();
-</script>
+<script src="/js/site-header.js"></script>
 <script src="js/tree-ticker.js"></script>
 </body>
 </html>

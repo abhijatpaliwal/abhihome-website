@@ -13,11 +13,9 @@
   <meta name="description" content="Cushion cover manufacturer &amp; supplier in India since 1965 — woven, printed, embroidered &amp; velvet. Private label for global retailers. GOTS, OEKO-TEX.">
   <meta property="og:title" content="Cushion Cover Manufacturer &amp; Supplier India | Abhi Home®">
   <meta property="og:description" content="Cushion cover manufacturer &amp; supplier in India since 1965 — woven, printed, embroidered &amp; velvet. Private label for global retailers. GOTS, OEKO-TEX.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <!-- CSS_DEFER:BEGIN -->
-<link rel="preload" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@300;400;500;600;700&display=optional" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@300;400;500;600;700&display=optional" rel="stylesheet"></noscript>
 <link rel="preload" href="css/style.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="css/style.css"></noscript>
 <!-- CSS_DEFER:END -->
@@ -591,7 +589,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
 .hero-headline{font-size:clamp(40px,6vw,72px);font-weight:500;line-height:1.08;color:var(--cream);margin-bottom:20px;letter-spacing:-.5px;overflow-wrap:anywhere}
 .hero-headline em{font-style:normal;color:var(--terracotta)}
 .hero-sub{font-size:clamp(16px,1.5vw,19px);letter-spacing:0;color:rgba(250,248,245,.88);margin-bottom:30px;font-weight:400}
-.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:rgba(250,248,245,.5);font-size:11px;letter-spacing:2px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:rgba(250,248,245,.5);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px}
 .scroll-hint::after{content:'';width:1px;height:36px;background:rgba(196,168,130,.6);display:block}
 @media (max-width:768px){
 .header-top{padding:12px 20px}
@@ -611,59 +609,65 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
-<style id="ah-mobile-nav">
-/* Mobile hamburger navigation - added 2026-06 */
-.nav-toggle{display:none;}
-@media (max-width:1024px){
-  header nav{position:relative;z-index:1000;display:flex;align-items:center;justify-content:flex-end;padding:8px 20px;overflow:visible;}
-  .nav-toggle{display:inline-flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;padding:8px 4px;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--charcoal);}
-  .nav-toggle-bars{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:24px;}
-  .nav-toggle-bars span{display:block;height:2px;width:24px;background:var(--green);transition:transform .3s ease,opacity .2s ease;}
-  header nav .nav-inner{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;max-width:none;margin:0;padding:0;background:var(--cream);border-top:1px solid var(--stone);box-shadow:0 14px 30px rgba(45,74,62,.16);max-height:0;opacity:0;visibility:hidden;overflow:hidden;transition:max-height .35s ease,opacity .25s ease;}
-  header.nav-open nav .nav-inner{max-height:85vh;opacity:1;visibility:visible;overflow-y:auto;}
-  header nav .nav-inner a{padding:15px 24px;border-bottom:1px solid rgba(45,74,62,.08);white-space:normal;font-size:12px;}
-  header.nav-open .nav-toggle-bars span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-  header.nav-open .nav-toggle-bars span:nth-child(2){opacity:0;}
-  header.nav-open .nav-toggle-bars span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-}
-@media (prefers-reduced-motion:reduce){.nav-toggle-bars span,header nav .nav-inner{transition:none;}}
-</style>
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 
-<!-- ANNOUNCEMENT BAR -->
-<div class="announcement-bar">
-  Third-Generation Certified Home Textiles Manufacturer · India · <a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a> · <a href="contact.html" style="color:inherit;text-decoration:underline;">Enquire</a>
-</div>
+<div class="sh-bar">Certified manufacturer since 1965 · Private label &amp; OEM · Shipping to 22 countries<span class="sh-bar-extra"> · <a href="mailto:hello@abhihome.in">hello@abhihome.in</a></span></div>
 
 <!-- HEADER -->
-<header>
-  <div class="header-top">
-    <div class="logo"><a class="logo-link" href="index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a></div>
-    <div class="header-actions">
-      <span><a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a></span>
-      <a href="infrastructure.html">Infrastructure</a>
-      <a href="sustainability.html">Sustainability</a>
-      <a href="contact.html" class="btn-catalogue" style="text-decoration:none;">Request Trade Catalogue</a>
-    </div>
+<header class="site-header">
+  <div class="sh-row">
+    <a class="sh-logo" href="/index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a>
+    <nav class="sh-nav" id="primary-nav" aria-label="Main">
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-b">Bath Mats &amp; Rugs<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu sh-two" id="sh-m-b">
+          <li><a class="sh-all" href="/bath.html">All bath mats &amp; rugs</a></li>
+          <li><a href="/tufted-cotton-bath-mats.html">Tufted cotton</a></li>
+          <li><a href="/woven-bath-mats.html">Woven</a></li>
+          <li><a href="/reversible-cotton-bath-mats.html">Reversible</a></li>
+          <li><a href="/organic-bath-mats.html">Organic</a></li>
+          <li><a href="/kids-bath-mats.html">Kids'</a></li>
+          <li><a href="/shaped-bath-mats.html">Shaped</a></li>
+          <li><a href="/crochet-bath-mats.html">Crochet</a></li>
+          <li><a href="/chenille-bath-rugs.html">Chenille bath rugs</a></li>
+          <li><a href="/cotton-bath-rugs.html">Cotton bath rugs</a></li>
+          <li><a href="/bath-rug-sets.html">Bath rug sets</a></li>
+          <li><a href="/bath-runners.html">Runners &amp; large rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-p">Products<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-p">
+          <li><a href="/cushions.html">Cushions</a></li>
+          <li><a href="/bedding.html">Bedding</a></li>
+          <li><a href="/quilts.html">Quilts</a></li>
+          <li><a href="/throws.html">Throws &amp; blankets</a></li>
+          <li><a href="/curtains.html">Curtains</a></li>
+          <li><a href="/shower-curtains.html">Shower curtains</a></li>
+          <li><a href="/kitchen.html">Kitchen &amp; dining</a></li>
+          <li><a href="/pouffe.html">Pouffes &amp; seating</a></li>
+          <li><a href="/rugs.html">Rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-c">Company<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-c">
+          <li><a href="/about.html">About us</a></li>
+          <li><a href="/infrastructure.html">Infrastructure</a></li>
+          <li><a href="/sustainability.html">Sustainability &amp; certifications</a></li>
+          <li><a href="/carbon-footprint.html">Carbon footprint</a></li>
+          <li><a href="/jobs.html">Careers</a></li>
+        </ul>
+      </div>
+      <a class="sh-link" href="/blog/index.html">Buyer Guides</a>
+      <a class="sh-link" href="/contact.html">Contact</a>
+      <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    </nav>
+    <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    <button class="sh-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sh-bars" aria-hidden="true"></span>Menu</button>
   </div>
-  <nav>
-    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-text">Menu</span></button>
-    <div class="nav-inner" id="primary-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="bedding.html">Bedding</a>
-      <a href="cushions.html">Cushions ▾</a>
-      <a href="throws.html">Throws & Blankets</a>
-      <a href="curtains.html">Curtains</a>
-      <a href="bath.html">Bath Textiles ▾</a>
-      <a href="shower-curtains.html">Shower Curtains</a>
-      <a href="kitchen.html">Kitchen & Dining ▾</a>
-      <a href="pouffe.html">Pouffe & Seating</a>
-      <a href="rugs.html">Rugs</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </nav>
 </header>
 <nav aria-label="Breadcrumb" style="background:var(--white,#fff);border-bottom:1px solid var(--stone,#e7dfcd);"><div style="max-width:1200px;margin:0 auto;padding:11px 40px;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:0.4px;color:#8a847e;"><a href="index.html" style="color:var(--green,#2D4A3E);text-decoration:none;">Home</a><span style="margin:0 9px;color:#c9c3b8;">&rsaquo;</span><span style="color:#6f6a5e;">Cushions</span></div></nav>
 <!-- INDIA_HUB_LINK -->
@@ -712,7 +716,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/AH-CC-24-1204.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/AH-CC-24-1204.jpg" alt="Damask scrollwork embroidered cushion in natural linen"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1204</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1204</p>
           <h3 class="product-name">Damask Scrollwork Cushion</h3>
           <p class="product-desc">Tone-on-tone damask scrollwork hand-embroidered in matching cream thread on natural linen. Available in custom colourways and sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Hand Embroidered</span><span class="product-badge">Custom Colourways</span></div>
@@ -723,7 +727,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/AH-CC-24-1203.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/AH-CC-24-1203.jpg" alt="Rust terracotta botanical cord stitch embroidered lumbar cushion" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1203</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1203</p>
           <h3 class="product-name">Botanical Cord Stitch Lumbar</h3>
           <p class="product-desc">Rust-terracotta linen with tonal cord-stitch embroidery — vertical columns of rounded leaves worked in matching thread. Lumbar format; custom colourways and sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Cord Stitch</span><span class="product-badge">Lumbar</span></div>
@@ -734,7 +738,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/AH-CC-24-1206.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/AH-CC-24-1206.jpg" alt="Sage green botanical block print embroidered lumbar on natural linen" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1206</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1206</p>
           <h3 class="product-name">Botanical Block Print Lumbar</h3>
           <p class="product-desc">Flowering buds in a block-print-inspired layout, embroidered in sage-green on natural linen. Lumbar format; available in custom colourways and sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Lumbar</span><span class="product-badge">Custom Colours</span></div>
@@ -745,7 +749,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/AH-CC-24-1216.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/AH-CC-24-1216.jpg" alt="Deep brown square cushion with golden damask fan scroll embroidery" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1216</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1216</p>
           <h3 class="product-name">Golden Fan Damask Cushion</h3>
           <p class="product-desc">Cocoa-brown linen embroidered with champagne-gold fan motifs and scroll borders in an all-over damask repeat. Hand-embroidered; custom colourways and sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Hand Embroidered</span><span class="product-badge">Custom Colours</span></div>
@@ -756,7 +760,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/AH-CC-24-1217.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/AH-CC-24-1217.jpg" alt="Natural linen square cushion with scattered fern embroidery in dusty rose" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1217</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1217</p>
           <h3 class="product-name">Fern Scatter Embroidered Cushion</h3>
           <p class="product-desc">Scattered fern and frond motifs embroidered in dusty-rose thread on a natural linen ground. Available in custom colourways and sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Botanical</span><span class="product-badge">Custom Colourways</span></div>
@@ -767,7 +771,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/AH-CC-25-66.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/AH-CC-25-66.jpg" alt="Blush pink silk cushion with white ornate medallion embroidery and corner tassels" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-25-66</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-25-66</p>
           <h3 class="product-name">Medallion Tassel Cushion</h3>
           <p class="product-desc">Blush-rose cotton with a white medallion centre, scroll border and silk corner tassels. SS 2025 range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS 2025</span><span class="product-badge">Tassel Detail</span><span class="product-badge">Custom Colours</span></div>
@@ -778,7 +782,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/AH-CC-25-73.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/AH-CC-25-73.jpg" alt="Off-white cushion with bold amber mustard botanical tufted embroidery" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-25-73</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-25-73</p>
           <h3 class="product-name">Amber Botanical Bouclé Cushion</h3>
           <p class="product-desc">Oversized abstract leaves and floral shapes worked in amber bouclé stitch on off-white cotton. SS 2025 range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS 2025</span><span class="product-badge">Bouclé Stitch</span><span class="product-badge">Custom Colours</span></div>
@@ -789,7 +793,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/AH-CC-25-1305.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/AH-CC-25-1305.jpg" alt="Olive sage green lumbar cushion with white minimalist abstract mark stitch embroidery" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-25-1305</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-25-1305</p>
           <h3 class="product-name">Abstract Mark Stitch Lumbar</h3>
           <p class="product-desc">Sage-green slubbed linen with white stitch marks — crosses, bars and dashes in a scattered freehand layout. Lumbar format; SS 2025 range; custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS 2025</span><span class="product-badge">Contemporary</span><span class="product-badge">Lumbar</span></div>
@@ -800,7 +804,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/AH-CC-25-1306.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/AH-CC-25-1306.jpg" alt="Cream linen lumbar with rust terracotta ikat vertical stripe embroidery" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-25-1306</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-25-1306</p>
           <h3 class="product-name">Ikat Stripe Embroidered Lumbar</h3>
           <p class="product-desc">Natural linen with vertical columns of rust-terracotta embroidery in an ikat-inspired feathered stripe. Lumbar format; SS 2025 range; custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS 2025</span><span class="product-badge">Ikat Inspired</span><span class="product-badge">Lumbar</span></div>
@@ -811,7 +815,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/B.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/B.jpg" alt="Golden caramel velvet cushion with raised 3D geometric maze interlocking pattern" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
           <h3 class="product-name">Geometric Maze Velvet Cushion</h3>
           <p class="product-desc">Caramel velvet with a raised 3D interlocking geometric pattern — channels and curves pressed into the pile for a maze-like surface. Custom order; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Velvet</span><span class="product-badge">3D Texture</span><span class="product-badge">Custom Colours</span></div>
@@ -822,7 +826,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Embroidered%20Cushions/Picture7.webp" type="image/webp"><img src="images/Cushions/Embroidered%20Cushions/Picture7.png" alt="Stone grey cushion with abstract organic flowing stitch embroidery" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
           <h3 class="product-name">Organic Flow Stitch Cushion</h3>
           <p class="product-desc">Stone-grey cotton with an abstract composition of flowing, coral-like stitch lines. Custom order; available in custom colourways and sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Abstract Art</span><span class="product-badge">Custom Colours</span></div>
@@ -833,7 +837,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/AW%20season/AH-CC-24-1229.webp" type="image/webp"><img src="images/Cushions/AW%20season/AH-CC-24-1229.jpg" alt="Windowpane chain stitch embroidered cushion in soft mint blue" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1229</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1229</p>
           <h3 class="product-name">Windowpane Chain Stitch Cushion</h3>
           <p class="product-desc">Architectural windowpane grid worked in chain-stitch on a mint-blue ground. Available in custom colourways and sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Chain Stitch</span><span class="product-badge">Custom Colours</span></div>
@@ -844,7 +848,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/AW%20season/AH-CC-24-1260.webp" type="image/webp"><img src="images/Cushions/AW%20season/AH-CC-24-1260.jpg" alt="Royal Bengal Tiger hand embroidered cushion on rich indigo with tropical botanicals" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1260</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1260</p>
           <h3 class="product-name">Royal Bengal Tiger Cushion</h3>
           <p class="product-desc">A Royal Bengal Tiger hand-embroidered in ochre and amber on indigo, surrounded by tropical botanicals. AW 2024 range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Hand Embroidered</span><span class="product-badge">Custom Colours</span><span class="product-badge">AW 2024</span></div>
@@ -867,7 +871,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Tufted%20Cushions/AH-CC-24-1209.webp" type="image/webp"><img src="images/Cushions/Tufted%20Cushions/AH-CC-24-1209.jpg" alt="Warm taupe plush tufted square cushion with horizontal brick pattern in chenille" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1209</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1209</p>
           <h3 class="product-name">Brick Weave Tufted Square</h3>
           <p class="product-desc">Mocha chenille tufted in an offset brick-weave pattern, tone-on-tone. Available in custom colourways and sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">Chenille Tufted</span><span class="product-badge">Custom Colours</span><span class="product-badge">OEKO-TEX</span></div>
@@ -878,7 +882,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Tufted%20Cushions/AH-CC-24-1214.webp" type="image/webp"><img src="images/Cushions/Tufted%20Cushions/AH-CC-24-1214.jpg" alt="Taupe blush lumbar cushion with raised semicircle rising sun tufted pattern" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1214</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1214</p>
           <h3 class="product-name">Rising Arch Tufted Lumbar</h3>
           <p class="product-desc">Blush-taupe lumbar with a tufted rising-arch composition in chenille against a flat ground. Available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Chenille Tufted</span><span class="product-badge">Lumbar</span><span class="product-badge">Custom Colours</span></div>
@@ -889,7 +893,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Tufted%20Cushions/Picture8.webp" type="image/webp"><img src="images/Cushions/Tufted%20Cushions/Picture8.jpg" alt="Ivory cotton cushion with amber rust tufted arc and black abstract design with black tassels" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
           <h3 class="product-name">Arc & Abstract Tassel Cushion</h3>
           <p class="product-desc">Natural cotton canvas with amber-rust tufted arcs, black painted abstract blocks and black corner tassels. Custom order; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Tufted</span><span class="product-badge">Tassel Detail</span><span class="product-badge">Custom Colours</span></div>
@@ -900,7 +904,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Tufted%20Cushions/Picture9.webp" type="image/webp"><img src="images/Cushions/Tufted%20Cushions/Picture9.jpg" alt="Vibrant coral rust square cushion with horizontal jacquard stripe and tufted chenille inserts" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
           <h3 class="product-name">Coral Stripe Tufted Cushion</h3>
           <p class="product-desc">Coral-rust jacquard weave with horizontal bands of raised tufted chenille. Available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Jacquard + Tufted</span><span class="product-badge">Custom Colours</span><span class="product-badge">Custom Sizes</span></div>
@@ -911,7 +915,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Tufted%20Cushions/Picture13.webp" type="image/webp"><img src="images/Cushions/Tufted%20Cushions/Picture13.jpg" alt="Natural cotton square cushion with geometric landscape design and tufted rust corner accents" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
           <h3 class="product-name">Landscape Geo Tufted Square</h3>
           <p class="product-desc">Pale cotton canvas with triangular landscape forms in sand and ivory, anchored by tufted rust-brown corner blocks. Available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Mixed Technique</span><span class="product-badge">Contemporary</span><span class="product-badge">Custom Colours</span></div>
@@ -922,7 +926,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Tufted%20Cushions/Picture14.webp" type="image/webp"><img src="images/Cushions/Tufted%20Cushions/Picture14.jpg" alt="Ivory lumbar cushion with black aztec tribal zigzag print and white tufted stripe inserts" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
           <h3 class="product-name">Tribal Zigzag Tufted Lumbar</h3>
           <p class="product-desc">Ivory canvas printed in black geometric zigzag and diamond motifs, with vertical bands of raised white tufted chenille. Lumbar format; custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Print + Tufted</span><span class="product-badge">Lumbar</span><span class="product-badge">Custom Colours</span></div>
@@ -933,7 +937,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Tufted%20Cushions/Picture15.webp" type="image/webp"><img src="images/Cushions/Tufted%20Cushions/Picture15.jpg" alt="Ivory lumbar cushion with natural sand diamond trellis tufted pattern" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
           <h3 class="product-name">Diamond Trellis Tufted Lumbar</h3>
           <p class="product-desc">Ivory cotton with a sand-coloured tufted diamond trellis in an all-over geometric pattern. Lumbar format; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Tufted</span><span class="product-badge">Lumbar</span><span class="product-badge">Custom Colours</span></div>
@@ -944,7 +948,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/Tufted%20Cushions/Picture6.webp" type="image/webp"><img src="images/Cushions/Tufted%20Cushions/Picture6.png" alt="Pure white square cushion with white raised abstract organic tufted shapes" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">Custom Order</p>
           <h3 class="product-name">White Abstract Tufted Cushion</h3>
           <p class="product-desc">All-white ribbed cotton with raised organic abstract tufted forms, tone-on-tone. Available in custom sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">Tonal Tufted</span><span class="product-badge">OEKO-TEX</span><span class="product-badge">Custom Sizes</span></div>
@@ -955,7 +959,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/AW%20season/AH-CC-24-1262.webp" type="image/webp"><img src="images/Cushions/AW%20season/AH-CC-24-1262.jpg" alt="Palm tree tufted lumbar cushion in dusty rose chenille with gold bead accents" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1262</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1262</p>
           <h3 class="product-name">Palm Tree Tufted Lumbar</h3>
           <p class="product-desc">Tufted palm trees in dusty-rose chenille with gold bead accents on natural linen, finished with an embroidered border. Lumbar format; custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Chenille Tufted</span><span class="product-badge">Gold Bead Detail</span><span class="product-badge">Lumbar</span></div>
@@ -966,7 +970,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/AW%20season/AH-CC-24-1269.webp" type="image/webp"><img src="images/Cushions/AW%20season/AH-CC-24-1269.jpg" alt="Sage green chenille stripe tufted cushion with vertical raised texture" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1269</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1269</p>
           <h3 class="product-name">Chenille Stripe Cushion</h3>
           <p class="product-desc">Raised chenille tufting forms vertical stripes on a sage-green woven base. Available in custom colourways and sizes; OEKO-TEX option.</p>
           <div class="product-badges"><span class="product-badge">OEKO-TEX</span><span class="product-badge">Chenille Tufted</span><span class="product-badge">Custom Colours</span></div>
@@ -988,7 +992,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image"><picture><source srcset="images/Cushions/AW%20season/AH-CC-24-1270.webp" type="image/webp"><img src="images/Cushions/AW%20season/AH-CC-24-1270.jpg" alt="Geometric oval appliqué lumbar cushion in terracotta on striped woven base" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1270</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-CC-24-1270</p>
           <h3 class="product-name">Geometric Oval Appliqué Lumbar</h3>
           <p class="product-desc">Rounded oval shapes in terracotta appliquéd onto a striped woven base. Lumbar format; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">Appliqué</span><span class="product-badge">Woven Base</span><span class="product-badge">Lumbar</span></div>
@@ -1035,7 +1039,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10087.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10087.png" alt="AH-10087 White Embroidered Floral Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10087</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10087</p>
           <h3 class="product-name">White Embroidered Garden Floral Cushion</h3>
           <p class="product-desc">White cotton cushion with a hand-embroidered garden scene — pink marigold blooms and scattered buds on trailing green stems in an all-over layout. Square format; SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Hand Embroidered</span><span class="product-badge">Square</span></div>
@@ -1046,7 +1050,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10089.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10089.png" alt="AH-10089 Sage Rose Bouquet Embroidered Cushion with Fringe" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10089</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10089</p>
           <h3 class="product-name">Sage Rose Bouquet Embroidered Cushion</h3>
           <p class="product-desc">Sage-green cushion with a hand-embroidered pink peony and rose bouquet centre, daisy border detail and an ivory fringe trim all around. SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Hand Embroidered</span><span class="product-badge">Fringe Trim</span></div>
@@ -1057,7 +1061,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10092.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10092.png" alt="AH-10092 Raised Daisy Embroidered Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10092</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10092</p>
           <h3 class="product-name">Raised Daisy & Wildflower Embroidered Cushion</h3>
           <p class="product-desc">Cream/white cushion with a scattered wildflower composition — raised loop-stitch daisies and cosmos in pink and yellow on green stems, over a watercolour-painted background. Square format; SS range; custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Raised Embroidery</span><span class="product-badge">Square</span></div>
@@ -1068,7 +1072,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10104.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10104.png" alt="AH-10104 Chrysanthemum Embroidered Lumbar Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10104</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10104</p>
           <h3 class="product-name">Chrysanthemum Embroidered Lumbar Cushion</h3>
           <p class="product-desc">Ivory lumbar cushion with two hand-embroidered chrysanthemums — one blush pink, one sage teal — surrounded by gold leaf and floral sprays in raised thread work. SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Hand Embroidered</span><span class="product-badge">Lumbar</span></div>
@@ -1079,7 +1083,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10059.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10059.png" alt="AH-10059 Sunset Landscape Appliqué Tassel Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10059</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10059</p>
           <h3 class="product-name">Sunset Landscape Appliqué Tassel Cushion</h3>
           <p class="product-desc">Appliqué cushion depicting a layered sunset landscape — pink sky, teal and sage waves, sun on the horizon — in fabric-cut and stitched appliqué with corner tassels. SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Appliqué</span><span class="product-badge">Corner Tassels</span></div>
@@ -1090,7 +1094,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10057.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10057.png" alt="AH-10057 Abstract Geometric Appliqué Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10057</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10057</p>
           <h3 class="product-name">Abstract Geo Appliqué Cushion</h3>
           <p class="product-desc">Appliqué cushion in a muted palette — sage, dusty pink, grey and steel blue geometric shapes with a sun motif and visible running-stitch detail. Square format; SS range; custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Appliqué</span><span class="product-badge">Square</span></div>
@@ -1101,7 +1105,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10065.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10065.png" alt="AH-10065 Colour-Block Circle Appliqué Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10065</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10065</p>
           <h3 class="product-name">Colour-Block Circle Appliqué Cushion</h3>
           <p class="product-desc">Appliqué cushion with overlapping circle and arc shapes in orange, navy, blush and teal, with visible stitching. Square format; SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Appliqué</span><span class="product-badge">Square</span></div>
@@ -1112,7 +1116,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10050.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10050.png" alt="AH-10050 Ombre Gradient Quilted Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10050</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10050</p>
           <h3 class="product-name">Sunset Ombre Quilted Cushion</h3>
           <p class="product-desc">Square cushion with a hand-dyed ombre gradient fading from lavender-purple through cream to coral-orange, with quilted panel lines across the surface. SS range; available in additional colourway gradients.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Ombre Dyed</span><span class="product-badge">Quilted</span></div>
@@ -1123,7 +1127,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10051.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10051.png" alt="AH-10051 Dusty Blue Quilted Panel Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10051</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10051</p>
           <h3 class="product-name">Dusty Blue Quilted Panel Cushion</h3>
           <p class="product-desc">Minimal square cushion in dusty blue with a quilted grid panel construction. Square format; SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Quilted</span><span class="product-badge">Square</span></div>
@@ -1134,7 +1138,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10052.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10052.png" alt="AH-10052 Terracotta Cream Patchwork Woven Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10052</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10052</p>
           <h3 class="product-name">Terracotta & Cream Patchwork Woven Cushion</h3>
           <p class="product-desc">Woven cushion in a patchwork grid of terracotta and cream textured panels, alternating dense and open weave sections. Square format; SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Woven</span><span class="product-badge">Square</span></div>
@@ -1145,7 +1149,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10069.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10069.png" alt="AH-10069 Pink Blush Stripe Woven Lumbar Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10069</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10069</p>
           <h3 class="product-name">Blush Ombre Stripe Woven Lumbar Cushion</h3>
           <p class="product-desc">Lumbar cushion woven in a blush-to-cream ombre stripe centre panel with deep burgundy woven border panels at each end. SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Woven</span><span class="product-badge">Lumbar</span></div>
@@ -1156,7 +1160,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10088.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10088.png" alt="AH-10088 Blush Tufted Floral Mandala Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10088</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10088</p>
           <h3 class="product-name">Blush Tufted Floral Mandala Cushion</h3>
           <p class="product-desc">Blush pink cushion with a hand-tufted mandala design — circular floral centre with diamond lattice and petal motifs in tone-on-tone raised loop pile. Square format; SS range; custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Hand Tufted</span><span class="product-badge">Square</span></div>
@@ -1167,7 +1171,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10095.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10095.png" alt="AH-10095 Ivory Ruffle Stripe Embroidered Lumbar" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10095</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10095</p>
           <h3 class="product-name">Ivory Ruffle-Edge Embroidered Lumbar Cushion</h3>
           <p class="product-desc">Ivory cotton lumbar cushion with vertical dot-and-dash embroidery in blush and pale blue, finished with a double ruffle trim all around. SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Embroidered</span><span class="product-badge">Ruffle Edge</span></div>
@@ -1178,7 +1182,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10098.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10098.png" alt="AH-10098 Vibrant Digital Floral Print Cushion with Lace Trim" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10098</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10098</p>
           <h3 class="product-name">Vibrant Digital Floral Print Cushion</h3>
           <p class="product-desc">Digital-printed cushion with bright pink, orange and yellow florals on a stripe base, finished with a white lace border trim. SS range; available in custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Digital Print</span><span class="product-badge">Lace Trim</span></div>
@@ -1189,7 +1193,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10100.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10100.png" alt="AH-10100 White Cushion with Multicolour Ruffle Border" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10100</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10100</p>
           <h3 class="product-name">White Cushion with Multicolour Ruffle Border</h3>
           <p class="product-desc">White cotton cushion with a multicolour ruffle border in orange, pink, blue and yellow. SS range; available in three border colourways (see AH-10100-B and AH-10100-C); custom sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Ruffle Border</span><span class="product-badge">3 Colourways</span></div>
@@ -1200,7 +1204,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10100-B.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10100-B.png" alt="AH-10100-B White Cushion with Terracotta Ruffle Border" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10100-B</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10100-B</p>
           <h3 class="product-name">White Cushion with Terracotta Ruffle Border</h3>
           <p class="product-desc">Terracotta colourway of the AH-10100 ruffle border cushion — white cotton ground with an orange-terracotta lace ruffle trim and scalloped edge. SS range; available in custom sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Ruffle Border</span><span class="product-badge">Terracotta</span></div>
@@ -1211,7 +1215,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10100-C.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10100-C.png" alt="AH-10100-C White Muslin Cushion with Teal Ruffle Border" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10100-C</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10100-C</p>
           <h3 class="product-name">White Muslin Cushion with Teal Ruffle Border</h3>
           <p class="product-desc">Teal colourway of the AH-10100 ruffle border cushion — white cotton muslin ground with a sage-teal ruffle trim. SS range; available in custom sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Ruffle Border</span><span class="product-badge">Teal</span></div>
@@ -1222,7 +1226,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       <div class="product-card">
         <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/SS%20Season/AH-10099.webp" type="image/webp"><img src="images/Cushions/SS%20Season/AH-10099.png" alt="AH-10099 Heart-Shaped Embroidered Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
         <div class="product-info">
-          <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10099</p>
+          <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-10099</p>
           <h3 class="product-name">Heart-Shaped Embroidered Cushion</h3>
           <p class="product-desc">Ivory heart-shaped cushion with a tufted pink embroidered heart centre and a printed floral ruffle border. SS range; suited to Valentine's and Mother's Day gifting programmes; custom colourways and sizes.</p>
           <div class="product-badges"><span class="product-badge">SS Season</span><span class="product-badge">Heart Shape</span><span class="product-badge">Gifting</span></div>
@@ -1241,7 +1245,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-001.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-001.jpeg" alt="AH-HW-001 October 31 Felt Appliqué Halloween Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-001</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-001</p>
             <h3 class="product-name">October 31 Felt Appliqué Cushion</h3>
             <p class="product-desc">Cream wool-feel square cushion with "October 31" felt appliqué lettering in charcoal black — a spiderweb worked into the numeral and a dangling 3D spider detail, finished with a whipstitch border. Square format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Halloween</span><span class="product-badge">Felt Appliqué</span><span class="product-badge">Square</span></div>
@@ -1252,7 +1256,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-002.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-002.png" alt="AH-HW-002 Happy Halloween Zombie Hands Embroidered Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-002</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-002</p>
             <h3 class="product-name">Happy Halloween Zombie Hands Cushion</h3>
             <p class="product-desc">White cotton square cushion with "HAPPY halloween" embroidered text and a row of zombie hands rising from the base in charcoal, burgundy and black. Square format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Halloween</span><span class="product-badge">Embroidered</span><span class="product-badge">Square</span></div>
@@ -1263,7 +1267,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-003.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-003.png" alt="AH-HW-003 Dancing Skeletons Embroidered Lumbar Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-003</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-003</p>
             <h3 class="product-name">Dancing Skeletons Embroidered Lumbar Cushion</h3>
             <p class="product-desc">Natural linen lumbar cushion with a row of dancing skeletons embroidered in black, finished with a rust-orange piped border. Lumbar format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Halloween</span><span class="product-badge">Embroidered</span><span class="product-badge">Lumbar</span></div>
@@ -1274,7 +1278,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-004.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-004.jpeg" alt="AH-HW-004 Spooktacular Black Velvet Lumbar Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-004</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-004</p>
             <h3 class="product-name">"Spooktacular" Black Velvet Lumbar Cushion</h3>
             <p class="product-desc">Long black velvet lumbar cushion with "SPOOKTACULAR" embroidered in a dripping pink-white font, with a Victorian witch figure appliquéd at one end. Long lumbar format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Halloween</span><span class="product-badge">Velvet</span><span class="product-badge">Long Lumbar</span></div>
@@ -1285,7 +1289,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-005.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-005.png" alt="AH-HW-005 Terracotta Spiderweb Tufted Lumbar Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-005</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-005</p>
             <h3 class="product-name">Terracotta Spiderweb Tufted Lumbar Cushion</h3>
             <p class="product-desc">Burnt-orange velvet lumbar cushion with a tonal tufted spiderweb design and two spider motifs in raised loop pile. Lumbar format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Halloween</span><span class="product-badge">Velvet Tufted</span><span class="product-badge">Lumbar</span></div>
@@ -1296,7 +1300,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-006.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-006.png" alt="AH-HW-006 Tis the Season to be Spooky Embroidered Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-006</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-006</p>
             <h3 class="product-name">"'Tis the Season to be Spooky" Cushion</h3>
             <p class="product-desc">Charcoal square cushion with "'Tis the Season to be Spooky" embroidered in layered orange, red and white, with bat motifs at the corners. Square format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Halloween</span><span class="product-badge">Embroidered</span><span class="product-badge">Square</span></div>
@@ -1307,7 +1311,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-007.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-007.png" alt="AH-HW-007 Hocus Pocus Plaid Lumbar Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-007</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-007</p>
             <h3 class="product-name">"Hocus Pocus" Plaid Lumbar Cushion</h3>
             <p class="product-desc">Grey and rust yarn-dyed plaid lumbar cushion with "Hocus Pocus" embroidered in orange against the woven tartan ground. Lumbar format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Halloween</span><span class="product-badge">Yarn-Dyed Plaid</span><span class="product-badge">Lumbar</span></div>
@@ -1318,7 +1322,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-008.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Halloween/AH-HW-008.png" alt="AH-HW-008 Once a Witch Embroidered Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-008</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-HW-008</p>
             <h3 class="product-name">"Once a Witch" Embroidered Cushion</h3>
             <p class="product-desc">Ivory cotton square cushion with "Once a witch, always a witch" embroidered in red and black script, with a witch hat and striped stocking boots illustration and a piped border. Available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Halloween</span><span class="product-badge">Embroidered</span><span class="product-badge">Gifting</span></div>
@@ -1338,7 +1342,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-001.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-001.png" alt="AH-XM-001 Christmas Stripe Square Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-001</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-001</p>
             <h3 class="product-name">Christmas Stripe Square Cushion</h3>
             <p class="product-desc">Red, white and forest-green vertical stripe square cushion with a fringe trim. Yarn-dyed; square format; available with or without fringe and in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Christmas</span><span class="product-badge">Yarn-Dyed Stripe</span><span class="product-badge">Fringe Trim</span></div>
@@ -1349,7 +1353,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-002.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-002.png" alt="AH-XM-002 Christmas Tree Tartan Lumbar Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-002</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-002</p>
             <h3 class="product-name">Christmas Tree Tartan Lumbar Cushion</h3>
             <p class="product-desc">Red and white tartan lumbar cushion with embroidered or printed Christmas pine trees set against the plaid ground. Lumbar format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Christmas</span><span class="product-badge">Tartan</span><span class="product-badge">Lumbar</span></div>
@@ -1360,7 +1364,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-003.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-003.png" alt="AH-XM-003 Jingle Appliqué Lumbar Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-003</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-003</p>
             <h3 class="product-name">"Jingle" Appliqué Lumbar Cushion</h3>
             <p class="product-desc">Ivory cotton lumbar cushion with "JINGLE" in red felt or chenille appliqué block lettering. Lumbar format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Christmas</span><span class="product-badge">Appliqué</span><span class="product-badge">Lumbar</span></div>
@@ -1371,7 +1375,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-004.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-004.png" alt="AH-XM-004 Christmas Plaid Square Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-004</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-004</p>
             <h3 class="product-name">Christmas Plaid Square Cushion</h3>
             <p class="product-desc">Christmas plaid in red, white and green — a fine yarn-dyed check woven in cotton with a piped border. Square format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Christmas</span><span class="product-badge">Yarn-Dyed Plaid</span><span class="product-badge">Piped Border</span></div>
@@ -1382,7 +1386,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-005.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-005.png" alt="AH-XM-005 Deep Red Geometric Woven Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-005</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-005</p>
             <h3 class="product-name">Deep Red Geometric Woven Cushion</h3>
             <p class="product-desc">Burgundy-red square cushion with a woven interlocking basket-weave geometric pattern in tonal raised texture. Square format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Christmas</span><span class="product-badge">Woven Geometric</span><span class="product-badge">Square</span></div>
@@ -1393,7 +1397,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-006.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-006.png" alt="AH-XM-006 Green Christmas Tartan Square Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-006</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-006</p>
             <h3 class="product-name">Green Christmas Tartan Square Cushion</h3>
             <p class="product-desc">Forest green and red Christmas tartan square cushion with a deep green ground, differentiating it from the red-dominant AH-XM-004. Square format; available with matching throw and in custom sizes.</p>
             <div class="product-badges"><span class="product-badge">Christmas</span><span class="product-badge">Tartan</span><span class="product-badge">Square</span></div>
@@ -1404,7 +1408,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-007.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-007.png" alt="AH-XM-007 Red Velvet Diamond Ikat Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-007</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-007</p>
             <h3 class="product-name">Red Velvet Diamond Ikat Cushion</h3>
             <p class="product-desc">Crimson velvet square cushion with an all-over cream diamond ikat pattern worked in raised jacquard or embroidery. Square format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Christmas</span><span class="product-badge">Velvet</span><span class="product-badge">Ikat Pattern</span></div>
@@ -1415,7 +1419,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-008.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-008.jpeg" alt="AH-XM-008 Christmas Tartan Lumbar Cushion" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-008</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-008</p>
             <h3 class="product-name">Christmas Tartan Lumbar Cushion</h3>
             <p class="product-desc">Cream and ivory ground Christmas tartan lumbar cushion with red and sage-green plaid lines and a red piped border. Lumbar format; available in custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Christmas</span><span class="product-badge">Tartan</span><span class="product-badge">Lumbar</span></div>
@@ -1426,7 +1430,7 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <div class="product-card">
           <div class="product-image" style="background:#f0e8dc;"><picture><source srcset="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-009.webp" type="image/webp"><img src="images/Cushions/Seasonal%20Pillows/Holiday%20Christmas/AH-XM-009.jpeg" alt="AH-XM-009 JOY Botanical Embroidered Pom-Pom Lumbar" style="width:100%;height:100%;object-fit:contain;" loading="lazy"></picture></div>
           <div class="product-info">
-            <p class="product-ref" style="font-size:10px;letter-spacing:2px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-009</p>
+            <p class="product-ref" style="font-size:12px;letter-spacing:1.5px;color:var(--terracotta);font-weight:700;margin-bottom:6px;">AH-XM-009</p>
             <h3 class="product-name">"JOY" Botanical Embroidered Lumbar Cushion</h3>
             <p class="product-desc">Ivory cotton lumbar with "JOY" embroidered in botanical lettering — each letter formed from hand-stitched holly sprigs, pine branches, red berries and pinecones in forest green and deep red, finished with red and green pom-pom corner trim. Lumbar format; custom colourways and sizes.</p>
             <div class="product-badges"><span class="product-badge">Christmas</span><span class="product-badge">Botanical Embroidery</span><span class="product-badge">Pom-Pom Trim</span></div>
@@ -1438,10 +1442,10 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     </div>
 
     <div style="padding:60px 40px;background:var(--sand);text-align:center;border-top:3px solid var(--terracotta);margin-top:48px;">
-      <p style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:16px;">Always Evolving</p>
+      <p style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:16px;">Always Evolving</p>
       <h3 style="font-family:'Fraunces',Georgia,serif;font-size:36px;color:var(--green);margin-bottom:16px;">Request the Latest Seasonal Lookbook</h3>
       <p style="font-size:15px;color:var(--gray-mid);max-width:520px;margin:0 auto 32px;line-height:1.8;">Get in touch to receive our current seasonal programme — with full product details, colourways and wholesale pricing.</p>
-      <a href="contact.html" style="display:inline-block;background:var(--green);color:var(--cream);padding:16px 36px;font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;font-family:'Hanken Grotesk',system-ui,sans-serif;text-decoration:none;">Request Seasonal Lookbook</a>
+      <a href="contact.html" style="display:inline-block;background:var(--green);color:var(--cream);padding:16px 36px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;font-family:'Hanken Grotesk',system-ui,sans-serif;text-decoration:none;">Request Seasonal Lookbook</a>
     </div>
   </div>
 </section>
@@ -1455,19 +1459,19 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;">
       <a href="blog/wholesale-pillow-covers.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:24px 22px;">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:500;color:var(--green);margin-bottom:10px;line-height:1.3;">Wholesale pillow covers: a buying guide</h3>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
       </a>
       <a href="blog/cushion-cover-buying-guide-for-retailers.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:24px 22px;">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:500;color:var(--green);margin-bottom:10px;line-height:1.3;">Cushion cover fabrics and sizes for retailers</h3>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
       </a>
       <a href="blog/cushion-filling-guide-for-retailers.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:24px 22px;">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:8px;">Buyer Guide</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:20px;font-weight:500;color:var(--green);margin-bottom:10px;line-height:1.3;">Cushion fillings compared</h3>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Read &rarr;</span>
       </a>
     </div>
   </div>
@@ -1482,8 +1486,8 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
       Browse our complete cushion and pillow collection. Request samples, discuss custom designs, or place bulk orders. Our team is ready to assist with wholesale pricing and custom development.
     </p>
     <div style="display: flex; gap: 24px; justify-content: center; flex-wrap: wrap;">
-      <button class="btn-primary">Request Trade Catalogue</button>
-      <a href="contact.html" style="padding: 16px 36px; border: 2px solid var(--green); color: var(--green); text-decoration: none; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700; font-family: 'Hanken Grotesk',system-ui,sans-serif; cursor: pointer; display: inline-block;">Contact Sales</a>
+      <a href="/contact.html#enquiry-form" class="btn-primary">Request Trade Catalogue</a>
+      <a href="contact.html" class="btn-secondary">Contact Sales</a>
     </div>
   </div>
 </section>
@@ -1498,34 +1502,34 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     </div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
       <a href="bedding.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Signature Collection</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Signature Collection</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:24px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Duvet Covers, Quilts & Bedspreads</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Quilts, bedspreads, duvet covers and sheet sets — GOTS organic and BCI cotton on request.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Bedding &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Bedding &rarr;</span>
       </a>
       <a href="kitchen.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Kitchen & Dining</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Kitchen & Dining</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:24px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Tea Towels, Aprons & Table Linen</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Tea towels, aprons, table runners, placemats and chair pads in cotton and linen blends.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Kitchen &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Kitchen &rarr;</span>
       </a>
       <a href="bath.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Bath Collection</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Bath Collection</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:24px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Bath Mats & Shower Curtains</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">OEKO-TEX certified bath mats and shower curtains in tufted and woven constructions.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Bath &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Bath &rarr;</span>
       </a>
       <a href="throws.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Soft Furnishings</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Soft Furnishings</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:24px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Cotton & Linen Throws and Blankets</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Block print, bouclé, stripe and pom-pom throws woven in cotton and recycled blends.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Throws &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Throws &rarr;</span>
       </a>
       <a href="pouffe.html" style="display:block;text-decoration:none;background:var(--cream);border-top:3px solid var(--terracotta);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Floor & Seating</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Floor & Seating</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:24px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Handcrafted Pouffes & Floor Cushions</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Pouffes and floor seating in cotton, recycled blends and mixed textiles.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Pouffes &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">Explore Pouffes &rarr;</span>
       </a>
     </div>
   </div>
@@ -1541,40 +1545,40 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;">
       <a href="cushion-manufacturer-us.html" style="display:block;text-decoration:none;background:#fff;border-top:3px solid var(--green);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">USA</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">USA</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Cushions for USA Retailers</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Private-label embroidered, woven and printed cushion covers shipped to <strong>Los Angeles / Long Beach</strong> and <strong>New York / Newark</strong>, with full OEKO-TEX, GOTS and GRS certification.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">View USA Programme &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">View USA Programme &rarr;</span>
       </a>
       <a href="cushion-manufacturer-uk.html" style="display:block;text-decoration:none;background:#fff;border-top:3px solid var(--green);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">UK</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">UK</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Cushions for UK Retailers</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Private-label embroidered, woven and printed cushion covers shipped to <strong>Felixstowe</strong> and <strong>Southampton</strong>, with full OEKO-TEX, GOTS and GRS certification.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">View UK Programme &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">View UK Programme &rarr;</span>
       </a>
       <a href="cushion-manufacturer-de.html" style="display:block;text-decoration:none;background:#fff;border-top:3px solid var(--green);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Germany</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Germany</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Cushions for Germany Retailers</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Private-label embroidered, woven and printed cushion covers shipped to <strong>Hamburg</strong> and <strong>Bremerhaven</strong>, with full OEKO-TEX, GOTS and GRS certification.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">View Germany Programme &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">View Germany Programme &rarr;</span>
       </a>
       <a href="cushion-manufacturer-fr.html" style="display:block;text-decoration:none;background:#fff;border-top:3px solid var(--green);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">France</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">France</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Cushions for France Retailers</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Private-label embroidered, woven and printed cushion covers shipped to <strong>Le Havre</strong> and <strong>Marseille-Fos</strong>, with full OEKO-TEX, GOTS and GRS certification.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">View France Programme &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">View France Programme &rarr;</span>
       </a>
       <a href="cushion-manufacturer-it.html" style="display:block;text-decoration:none;background:#fff;border-top:3px solid var(--green);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Italy</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">Italy</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Cushions for Italy Retailers</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Private-label embroidered, woven and printed cushion covers shipped to <strong>Genoa</strong> and <strong>La Spezia</strong>, with full OEKO-TEX, GOTS and GRS certification.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">View Italy Programme &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">View Italy Programme &rarr;</span>
       </a>
       <a href="cushion-manufacturer-ae.html" style="display:block;text-decoration:none;background:#fff;border-top:3px solid var(--green);padding:32px 28px;transition:transform 0.2s,box-shadow 0.2s;" onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">UAE</p>
+        <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:12px;">UAE</p>
         <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:12px;line-height:1.3;">Cushions for UAE Retailers</h3>
         <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;color:#4a4a4a;line-height:1.6;margin-bottom:20px;">Private-label embroidered, woven and printed cushion covers shipped to <strong>Jebel Ali (Dubai)</strong> and <strong>Khor Fakkan</strong>, with full OEKO-TEX, GOTS and GRS certification.</p>
-        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--green);font-weight:700;">View UAE Programme &rarr;</span>
+        <span style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);font-weight:700;">View UAE Programme &rarr;</span>
       </a>
     </div>
   </div>
@@ -1597,12 +1601,12 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
     </div>
         <!-- FOOTER TREE TICKER (compact) -->
     <div class="footer-tree-strip" style="text-align:center;padding:18px 20px;margin-bottom:34px;border:1px solid rgba(196,168,130,0.25);border-radius:4px;background:rgba(196,168,130,0.06);">
-      <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#C4A882;font-weight:600;margin-bottom:6px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px;"><path d="M12 22V10"/><path d="M12 12C8 12 5 9 5 5c4 0 7 3 7 7z"/><path d="M12 11c0-3 3-6 7-6 0 4-3 6-7 6z"/></svg>Live Tree Counter</div>
+      <div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#C4A882;font-weight:600;margin-bottom:6px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px;"><path d="M12 22V10"/><path d="M12 12C8 12 5 9 5 5c4 0 7 3 7 7z"/><path d="M12 11c0-3 3-6 7-6 0 4-3 6-7 6z"/></svg>Live Tree Counter</div>
       <div style="font-family:'Fraunces',Georgia,serif;font-size:30px;font-weight:500;color:#FAF8F5;line-height:1;letter-spacing:0.5px;">
         <span class="tree-ticker-count" data-animate="true" data-duration="1500">0</span>
         <span style="font-size:14px;color:rgba(250,248,245,0.55);letter-spacing:2px;text-transform:uppercase;margin-left:8px;">trees planted</span>
       </div>
-      <div style="font-size:11px;color:rgba(250,248,245,0.5);margin-top:6px;letter-spacing:1px;">Target <span class="tree-ticker-goal">10,000+</span> in 2026 &middot; <a href="carbon-footprint.html" style="color:#C4A882;text-decoration:none;border-bottom:1px solid rgba(196,168,130,0.4);">See our plantation programme &rarr;</a></div>
+      <div style="font-size:12px;color:rgba(250,248,245,0.5);margin-top:6px;letter-spacing:1px;">Target <span class="tree-ticker-goal">10,000+</span> in 2026 &middot; <a href="carbon-footprint.html" style="color:#C4A882;text-decoration:none;border-bottom:1px solid rgba(196,168,130,0.4);">See our plantation programme &rarr;</a></div>
     </div>
 
     <div class="footer-top">
@@ -1617,11 +1621,11 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
         <!-- LINKEDIN_LINK:BEGIN -->
         <div class="footer-social" style="margin-top:20px;display:flex;align-items:center;gap:10px;">
           <a href="https://www.linkedin.com/company/13447691/" target="_blank" rel="noopener noreferrer" aria-label="Follow Abhi Home on LinkedIn" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid rgba(196,168,130,0.4);border-radius:50%;color:#C4A882;text-decoration:none;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='#C4A882';this.style.color='#2C2C2C';" onmouseout="this.style.background='transparent';this.style.color='#C4A882';"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.452 20.452h-3.554V14.84c0-1.34-.026-3.06-1.867-3.06-1.867 0-2.153 1.458-2.153 2.963v5.71H9.324V9h3.414v1.561h.048c.476-.9 1.637-1.852 3.369-1.852 3.6 0 4.268 2.37 4.268 5.451v6.292zM5.337 7.433a2.064 2.064 0 01-2.064-2.065 2.064 2.064 0 112.064 2.065zm1.777 13.019H3.56V9h3.554v11.452zM22.227 0H1.77C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.77 24h20.454C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0h.002z"/></svg></a>
-          <span style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:rgba(196,168,130,0.9);font-weight:600;">Follow on LinkedIn</span>
+          <span style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(196,168,130,0.9);font-weight:600;">Follow on LinkedIn</span>
         </div>
         <!-- LINKEDIN_LINK:END -->
         <!-- BRAND_NOTICE -->
-        <p class="footer-notice" style="font-size: 10px; opacity: 0.7; margin-top: 14px; line-height: 1.55; letter-spacing: 0.3px;">
+        <p class="footer-notice" style="font-size: 12px; opacity: 0.7; margin-top: 14px; line-height: 1.55; letter-spacing: 0.3px;">
           Official website: <strong>www.abhihome.in</strong> &mdash; A third-generation family home-textile business in India since 1965, today trading as Abhi Home<sup>&reg;</sup> (a registered trademark). We are not affiliated with any other domain or business.
         </p>
         <!-- /BRAND_NOTICE -->
@@ -1688,22 +1692,6 @@ nav{border-top:1px solid var(--stone);background:var(--cream)}
 
 <script src="js/lightbox.js"></script>
 <script src="js/tree-ticker.js"></script>
-<script id="ah-mobile-nav-js">
-(function(){
-  var header=document.querySelector('header');
-  var toggle=header&&header.querySelector('.nav-toggle');
-  var navInner=header&&header.querySelector('.nav-inner');
-  if(!header||!toggle||!navInner)return;
-  function setOpen(open){
-    header.classList.toggle('nav-open',open);
-    toggle.setAttribute('aria-expanded',open?'true':'false');
-    toggle.setAttribute('aria-label',open?'Close menu':'Open menu');
-  }
-  toggle.addEventListener('click',function(e){e.stopPropagation();setOpen(!header.classList.contains('nav-open'));});
-  Array.prototype.forEach.call(navInner.querySelectorAll('a'),function(a){a.addEventListener('click',function(){setOpen(false);});});
-  document.addEventListener('click',function(e){if(header.classList.contains('nav-open')&&!header.contains(e.target))setOpen(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)setOpen(false);});
-})();
-</script>
+<script src="/js/site-header.js"></script>
 </body>
 </html>

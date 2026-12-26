@@ -10,9 +10,8 @@
   <link rel="manifest" href="/site.webmanifest">
   <title>Cushion &amp; Cushion Cover Manufacturers in India | Abhi Home®</title>
   <meta name="description" content="Cushion and cushion cover manufacturer in India since 1965. Private-label covers and filled cushions, OEKO-TEX, GOTS and GRS certified. Request samples.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@300;400;500;600;700&display=optional" rel="stylesheet">
+  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <!-- BEGIN SEO BLOCK (auto-generated) -->
   <link rel="canonical" href="https://www.abhihome.in/cushion-manufacturers-india.html" />
@@ -161,58 +160,65 @@
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
-<style id="ah-mobile-nav">
-/* Mobile hamburger navigation - added 2026-06 */
-.nav-toggle{display:none;}
-@media (max-width:1024px){
-  header nav{position:relative;z-index:1000;display:flex;align-items:center;justify-content:flex-end;padding:8px 20px;overflow:visible;}
-  .nav-toggle{display:inline-flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;padding:8px 4px;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--charcoal);}
-  .nav-toggle-bars{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:24px;}
-  .nav-toggle-bars span{display:block;height:2px;width:24px;background:var(--green);transition:transform .3s ease,opacity .2s ease;}
-  header nav .nav-inner{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;max-width:none;margin:0;padding:0;background:var(--cream);border-top:1px solid var(--stone);box-shadow:0 14px 30px rgba(45,74,62,.16);max-height:0;opacity:0;visibility:hidden;overflow:hidden;transition:max-height .35s ease,opacity .25s ease;}
-  header.nav-open nav .nav-inner{max-height:85vh;opacity:1;visibility:visible;overflow-y:auto;}
-  header nav .nav-inner a{padding:15px 24px;border-bottom:1px solid rgba(45,74,62,.08);white-space:normal;font-size:12px;}
-  header.nav-open .nav-toggle-bars span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-  header.nav-open .nav-toggle-bars span:nth-child(2){opacity:0;}
-  header.nav-open .nav-toggle-bars span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-}
-@media (prefers-reduced-motion:reduce){.nav-toggle-bars span,header nav .nav-inner{transition:none;}}
-</style>
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 
-<!-- ANNOUNCEMENT BAR -->
-<div class="announcement-bar">
-  Third-Generation Certified Home Textiles Manufacturer · India · <a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a> · <a href="contact.html" style="color:inherit;text-decoration:underline;">Enquire</a>
-</div>
+<div class="sh-bar">Certified manufacturer since 1965 · Private label &amp; OEM · Shipping to 22 countries<span class="sh-bar-extra"> · <a href="mailto:hello@abhihome.in">hello@abhihome.in</a></span></div>
 
 <!-- HEADER -->
-<header>
-  <div class="header-top">
-    <div class="logo"><a class="logo-link" href="index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a></div>
-    <div class="header-actions">
-      <span><a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a></span>
-      <a href="infrastructure.html">Infrastructure</a>
-      <a href="sustainability.html">Sustainability</a>
-      <a href="contact.html" class="btn-catalogue" style="text-decoration:none;">Request Trade Catalogue</a>
-    </div>
+<header class="site-header">
+  <div class="sh-row">
+    <a class="sh-logo" href="/index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a>
+    <nav class="sh-nav" id="primary-nav" aria-label="Main">
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-b">Bath Mats &amp; Rugs<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu sh-two" id="sh-m-b">
+          <li><a class="sh-all" href="/bath.html">All bath mats &amp; rugs</a></li>
+          <li><a href="/tufted-cotton-bath-mats.html">Tufted cotton</a></li>
+          <li><a href="/woven-bath-mats.html">Woven</a></li>
+          <li><a href="/reversible-cotton-bath-mats.html">Reversible</a></li>
+          <li><a href="/organic-bath-mats.html">Organic</a></li>
+          <li><a href="/kids-bath-mats.html">Kids'</a></li>
+          <li><a href="/shaped-bath-mats.html">Shaped</a></li>
+          <li><a href="/crochet-bath-mats.html">Crochet</a></li>
+          <li><a href="/chenille-bath-rugs.html">Chenille bath rugs</a></li>
+          <li><a href="/cotton-bath-rugs.html">Cotton bath rugs</a></li>
+          <li><a href="/bath-rug-sets.html">Bath rug sets</a></li>
+          <li><a href="/bath-runners.html">Runners &amp; large rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-p">Products<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-p">
+          <li><a href="/cushions.html">Cushions</a></li>
+          <li><a href="/bedding.html">Bedding</a></li>
+          <li><a href="/quilts.html">Quilts</a></li>
+          <li><a href="/throws.html">Throws &amp; blankets</a></li>
+          <li><a href="/curtains.html">Curtains</a></li>
+          <li><a href="/shower-curtains.html">Shower curtains</a></li>
+          <li><a href="/kitchen.html">Kitchen &amp; dining</a></li>
+          <li><a href="/pouffe.html">Pouffes &amp; seating</a></li>
+          <li><a href="/rugs.html">Rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-c">Company<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-c">
+          <li><a href="/about.html">About us</a></li>
+          <li><a href="/infrastructure.html">Infrastructure</a></li>
+          <li><a href="/sustainability.html">Sustainability &amp; certifications</a></li>
+          <li><a href="/carbon-footprint.html">Carbon footprint</a></li>
+          <li><a href="/jobs.html">Careers</a></li>
+        </ul>
+      </div>
+      <a class="sh-link" href="/blog/index.html">Buyer Guides</a>
+      <a class="sh-link" href="/contact.html">Contact</a>
+      <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    </nav>
+    <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    <button class="sh-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sh-bars" aria-hidden="true"></span>Menu</button>
   </div>
-  <nav>
-    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-text">Menu</span></button>
-    <div class="nav-inner" id="primary-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="bedding.html">Bedding</a>
-      <a href="cushions.html">Cushions &#9662;</a>
-      <a href="throws.html">Throws &amp; Blankets</a>
-      <a href="curtains.html">Curtains</a>
-      <a href="bath.html">Bath Textiles &#9662;</a>
-      <a href="shower-curtains.html">Shower Curtains</a>
-      <a href="kitchen.html">Kitchen &amp; Dining &#9662;</a>
-      <a href="pouffe.html">Pouffe &amp; Seating</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </nav>
 </header>
 <nav aria-label="Breadcrumb" style="background:var(--white,#fff);border-bottom:1px solid var(--stone,#e7dfcd);"><div style="max-width:1200px;margin:0 auto;padding:11px 40px;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:0.4px;color:#8a847e;"><a href="index.html" style="color:var(--green,#2D4A3E);text-decoration:none;">Home</a><span style="margin:0 9px;color:#c9c3b8;">&rsaquo;</span><a href="cushions.html" style="color:var(--green,#2D4A3E);text-decoration:none;">Cushions</a><span style="margin:0 9px;color:#c9c3b8;">&rsaquo;</span><span style="color:#6f6a5e;">Cushion Manufacturers in India</span></div></nav>
 <section class="hero" style="min-height:60vh;">
@@ -438,7 +444,7 @@
           <a href="home-textile-manufacturers-india.html" style="display:block;background:#fff;border-top:3px solid var(--terracotta);padding:24px;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;"
   onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';"
   onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
+  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
   <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:8px;line-height:1.3;">Home Textile Manufacturers</h3>
   <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;color:#4a4a4a;">All categories</p>
 </a>
@@ -446,7 +452,7 @@
 <a href="bedding-manufacturers-india.html" style="display:block;background:#fff;border-top:3px solid var(--terracotta);padding:24px;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;"
   onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';"
   onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
+  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
   <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:8px;line-height:1.3;">Bedding Manufacturers</h3>
   <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;color:#4a4a4a;">Duvets · Sheets · Quilts</p>
 </a>
@@ -454,7 +460,7 @@
 <a href="bath-textile-manufacturers-india.html" style="display:block;background:#fff;border-top:3px solid var(--terracotta);padding:24px;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;"
   onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';"
   onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
+  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
   <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:8px;line-height:1.3;">Bath Textile Manufacturers</h3>
   <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;color:#4a4a4a;">Bath mats · Shower curtains</p>
 </a>
@@ -462,7 +468,7 @@
 <a href="kitchen-linen-manufacturers-india.html" style="display:block;background:#fff;border-top:3px solid var(--terracotta);padding:24px;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;"
   onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';"
   onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
+  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
   <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:8px;line-height:1.3;">Kitchen Linen Manufacturers</h3>
   <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;color:#4a4a4a;">Tea towels · Aprons · Table linen</p>
 </a>
@@ -470,7 +476,7 @@
 <a href="throws-manufacturers-india.html" style="display:block;background:#fff;border-top:3px solid var(--terracotta);padding:24px;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;"
   onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';"
   onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
+  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
   <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:8px;line-height:1.3;">Throws &amp; Blanket Manufacturers</h3>
   <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;color:#4a4a4a;">Woven · Knitted · Printed</p>
 </a>
@@ -478,7 +484,7 @@
 <a href="pouffe-manufacturers-india.html" style="display:block;background:#fff;border-top:3px solid var(--terracotta);padding:24px;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s;"
   onmouseover="this.style.transform='translateY(-4px)';this.style.boxShadow='0 12px 32px rgba(45,74,62,0.12)';"
   onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='none';">
-  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
+  <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:10px;">India Programme</p>
   <h3 style="font-family:'Fraunces',Georgia,serif;font-size:22px;font-weight:500;color:var(--green);margin-bottom:8px;line-height:1.3;">Pouffe Manufacturers</h3>
   <p style="font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;color:#4a4a4a;">Pouffes · Floor seating</p>
 </a>
@@ -494,7 +500,7 @@
       Share your buyer brief — we'll come back in 12 working hours with a sampling plan, indicative pricing and the certifications scope that matches your compliance framework.
     </p>
     <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
-      <a href="contact.html" style="display:inline-block;padding:16px 32px;background:var(--terracotta);color:#fff;text-decoration:none;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700;">Contact the team &rarr;</a>
+      <a href="contact.html" style="display:inline-block;padding:16px 32px;background:var(--terracotta);color:#1E3329;text-decoration:none;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700;">Contact the team &rarr;</a>
       <a href="cushions.html" style="display:inline-block;padding:16px 32px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.4);text-decoration:none;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700;">See the Cushion range</a>
     </div>
   </div>
@@ -503,8 +509,8 @@
   <div class="section-inner" style="text-align:center;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;">
       <!-- ADDRESS_STRIP:BEGIN -->
   <p style="font-size:12px;line-height:1.8;opacity:0.7;max-width:760px;margin:22px auto;padding:18px 0;border-top:1px solid rgba(196,168,130,0.22);border-bottom:1px solid rgba(196,168,130,0.22);">
-    <strong style="letter-spacing:2px;text-transform:uppercase;font-size:9.5px;color:#C4A882;">Corporate Office &amp; Showroom</strong><br>E-93, Sector 63, Noida-201301, Uttar Pradesh, Bharat (India)<br><br>
-    <strong style="letter-spacing:2px;text-transform:uppercase;font-size:9.5px;color:#C4A882;">Manufacturing Facility</strong><br>Plot 24, Sector 25 Part 2, HUDA, Panipat-132103. Haryana. Bharat(India)<br><br>
+    <strong style="letter-spacing:1.5px;text-transform:uppercase;font-size:12px;color:#C4A882;">Corporate Office &amp; Showroom</strong><br>E-93, Sector 63, Noida-201301, Uttar Pradesh, Bharat (India)<br><br>
+    <strong style="letter-spacing:1.5px;text-transform:uppercase;font-size:12px;color:#C4A882;">Manufacturing Facility</strong><br>Plot 24, Sector 25 Part 2, HUDA, Panipat-132103. Haryana. Bharat(India)<br><br>
     +91-981-793-1900
   </p>
   <!-- ADDRESS_STRIP:END -->
@@ -523,22 +529,6 @@
       </p>
   </div>
 </footer>
-<script id="ah-mobile-nav-js">
-(function(){
-  var header=document.querySelector('header');
-  var toggle=header&&header.querySelector('.nav-toggle');
-  var navInner=header&&header.querySelector('.nav-inner');
-  if(!header||!toggle||!navInner)return;
-  function setOpen(open){
-    header.classList.toggle('nav-open',open);
-    toggle.setAttribute('aria-expanded',open?'true':'false');
-    toggle.setAttribute('aria-label',open?'Close menu':'Open menu');
-  }
-  toggle.addEventListener('click',function(e){e.stopPropagation();setOpen(!header.classList.contains('nav-open'));});
-  Array.prototype.forEach.call(navInner.querySelectorAll('a'),function(a){a.addEventListener('click',function(){setOpen(false);});});
-  document.addEventListener('click',function(e){if(header.classList.contains('nav-open')&&!header.contains(e.target))setOpen(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)setOpen(false);});
-})();
-</script>
+<script src="/js/site-header.js"></script>
 </body>
 </html>
