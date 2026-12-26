@@ -36,8 +36,6 @@
   var BASE_COUNT      = 500;        // trees planted BEFORE the Grow-Trees collaboration
   var PROGRAM_START   = '2026-05';  // first month of the 900/month Grow-Trees pledge (May 2026)
   var MONTHLY_PLEDGE  = 900;        // trees Grow-Trees plants every calendar month (1 certificate each)
-  var YEAR_GOAL       = 10000;      // marketing target for 2026
-  var GOAL_YEAR       = 2026;
   // -----------------------------------------------------------
 
   // Seeded PRNG (Mulberry32). Same seed => same sequence.
@@ -179,13 +177,6 @@
   // Public API
   global.AbhiTreeTicker = {
     treesOnDate:   treesOnDate,
-    monthsRemainingIn2026: function () {
-      var n = new Date();
-      if (n.getFullYear() < GOAL_YEAR) return 12;
-      if (n.getFullYear() > GOAL_YEAR) return 0;
-      return 12 - (n.getMonth() + 1) + 1;
-    },
-    yearGoal:      YEAR_GOAL,
     monthlyPledge: MONTHLY_PLEDGE,
     baseCount:     BASE_COUNT,
     programStart:  PROGRAM_START,
@@ -213,11 +204,6 @@
       } else {
         el.textContent = fmt(total);
       }
-    }
-    // Year goal labels
-    var goalNodes = document.querySelectorAll('.tree-ticker-goal');
-    for (var j = 0; j < goalNodes.length; j++) {
-      goalNodes[j].textContent = fmt(YEAR_GOAL) + '+';
     }
   }
 
