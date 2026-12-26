@@ -3,7 +3,9 @@
  */
 
 /* ── Brand fonts, served from this site. display:optional plus the preload in each
-   page keeps the layout from jumping while they load. ── */
+   page keeps the layout from jumping while they load.
+   fraunces-latin.woff2 has its capital J redrawn with a straight stem. Do not replace the
+   file with a fresh Google Fonts copy, or the original bent J comes back. ── */
 @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400 600; font-display: optional; src: url('/fonts/fraunces-latin.woff2') format('woff2'); }
 @font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 300 700; font-display: optional; src: url('/fonts/hanken-grotesk-latin.woff2') format('woff2'); }
 
