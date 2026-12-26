@@ -25,117 +25,10 @@
   <link rel="canonical" href="https://www.abhihome.in/carbon-footprint.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="author" content="Abhi Home">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@300;400;500;600;700&display=optional" rel="stylesheet">
+  <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --green:      #2D4A3E;
-      --green-light:#3D5F52;
-      --cream:      #FAF8F5;
-      --sand:       #F0E8DC;
-      --terracotta: #C4A882;
-      --gold:       #B5904A;
-      --charcoal:   #2C2C2C;
-      --gray-mid:   #8A8480;
-      --stone:      #E8E2D9;
-      --white:      #FFFFFF;
-    }
-    body {
-      font-family: 'Hanken Grotesk',system-ui,sans-serif;
-      background: var(--cream);
-      color: var(--charcoal);
-      font-size: 16px;
-      line-height: 1.7;
-    }
-    .announcement-bar {
-      background: var(--green);
-      color: var(--cream);
-      text-align: center;
-      font-size: 12px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      padding: 10px 20px;
-      font-weight: 500;
-    }
-    header {
-      background: var(--cream);
-      border-bottom: 1px solid var(--stone);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .header-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 18px 60px;
-      max-width: 1400px;
-      margin: 0 auto;
-    }
-    .logo {
-      font-family: 'Fraunces',Georgia,serif;
-      font-size: 26px;
-      font-weight: 600;
-      color: var(--green);
-      letter-spacing: 3px;
-      text-transform: uppercase;
-    }
-    .logo span {
-      font-size: 13px;
-      display: block;
-      letter-spacing: 4px;
-      color: var(--terracotta);
-      font-weight: 400;
-      margin-top: -4px;
-    }
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      font-size: 13px;
-      color: var(--gray-mid);
-      letter-spacing: 1px;
-    }
-    .header-actions a {
-      color: var(--green);
-      text-decoration: none;
-      font-weight: 500;
-    }
-    .btn-catalogue {
-      background: var(--green);
-      color: var(--cream) !important;
-      padding: 10px 22px;
-      letter-spacing: 1.5px;
-      font-size: 11px;
-      text-transform: uppercase;
-      font-weight: 600;
-      border-radius: 2px;
-    }
-    nav {
-      background: var(--cream);
-      border-bottom: 1px solid var(--stone);
-    }
-    .nav-inner {
-      display: flex;
-      gap: 36px;
-      padding: 14px 60px;
-      max-width: 1400px;
-      margin: 0 auto;
-      font-size: 12px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      font-weight: 500;
-    }
-    .nav-inner a {
-      color: var(--charcoal);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-    .nav-inner a:hover, .nav-inner a.active { color: var(--green); }
-
     /* === PAGE-SPECIFIC === */
     .cf-hero {
       background: linear-gradient(135deg, #1f3a2f 0%, #2D4A3E 50%, #3D5F52 100%);
@@ -161,8 +54,8 @@
       z-index: 2;
     }
     .cf-eyebrow {
-      font-size: 11px;
-      letter-spacing: 4px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       color: var(--terracotta);
       font-weight: 600;
@@ -171,18 +64,18 @@
     .cf-headline {
       font-family: 'Fraunces',Georgia,serif;
       font-size: clamp(34px, 5vw, 56px);
-      font-weight: 400;
+      font-weight: 500;
       line-height: 1.15;
       letter-spacing: 1px;
       margin-bottom: 14px;
     }
     .cf-headline em {
       color: var(--terracotta);
-      font-style: italic;
+      
     }
     .cf-subhead {
       font-family: 'Fraunces',Georgia,serif;
-      font-style: italic;
+      
       font-size: clamp(18px, 2.2vw, 24px);
       color: rgba(250,248,245,0.78);
       margin-bottom: 56px;
@@ -197,8 +90,8 @@
       backdrop-filter: blur(4px);
     }
     .ticker-label {
-      font-size: 11px;
-      letter-spacing: 4px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       color: var(--terracotta);
       font-weight: 600;
@@ -238,8 +131,8 @@
       line-height: 1.2;
     }
     .ticker-meta-item .lbl {
-      font-size: 10px;
-      letter-spacing: 2px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       color: rgba(250,248,245,0.55);
       margin-top: 4px;
@@ -259,8 +152,8 @@
       margin: 0 auto;
     }
     .cf-section-eyebrow {
-      font-size: 11px;
-      letter-spacing: 4px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       color: var(--terracotta);
       font-weight: 600;
@@ -270,7 +163,7 @@
     .cf-section-title {
       font-family: 'Fraunces',Georgia,serif;
       font-size: clamp(28px, 4vw, 42px);
-      font-weight: 400;
+      font-weight: 500;
       color: var(--green);
       text-align: center;
       margin-bottom: 16px;
@@ -278,7 +171,7 @@
       line-height: 1.2;
     }
     .cf-section-title em {
-      font-style: italic;
+      
       color: var(--terracotta);
     }
     .cf-section-sub {
@@ -322,8 +215,8 @@
       margin-bottom: 8px;
     }
     .pledge-unit {
-      font-size: 11px;
-      letter-spacing: 2.5px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       color: var(--terracotta);
       font-weight: 600;
@@ -351,13 +244,13 @@
     .project-info h3 {
       font-family: 'Fraunces',Georgia,serif;
       font-size: 36px;
-      font-weight: 400;
+      font-weight: 500;
       color: var(--green);
       letter-spacing: 0.5px;
       margin-bottom: 18px;
       line-height: 1.2;
     }
-    .project-info h3 em { color: var(--terracotta); font-style: italic; }
+    .project-info h3 em { color: var(--terracotta); }
     .project-info p {
       font-size: 15px;
       color: var(--charcoal);
@@ -373,8 +266,8 @@
       border-top: 1px solid rgba(45,74,62,0.18);
     }
     .project-spec dt {
-      font-size: 10px;
-      letter-spacing: 2px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       color: var(--terracotta);
       font-weight: 600;
@@ -437,10 +330,10 @@
       line-height: 1.1;
       display: block;
     }
-    .impact-num em { color: var(--terracotta); font-style: italic; font-size: 22px; }
+    .impact-num em { color: var(--terracotta); font-size: 22px; }
     .impact-lbl {
-      font-size: 10px;
-      letter-spacing: 2.5px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
       color: var(--terracotta);
       font-weight: 600;
@@ -453,10 +346,10 @@
     }
     .impact-note {
       text-align: center;
-      font-size: 11px;
+      font-size: 12px;
       color: var(--gray-mid);
       margin-top: 24px;
-      font-style: italic;
+      
     }
 
     /* === GALLERY === */
@@ -493,7 +386,7 @@
       padding: 10px 14px;
       background: linear-gradient(transparent, rgba(0,0,0,0.7));
       color: var(--cream);
-      font-size: 11px;
+      font-size: 12px;
       letter-spacing: 1.5px;
       text-transform: uppercase;
       opacity: 0;
@@ -519,11 +412,11 @@
     .cta-strip h3 {
       font-family: 'Fraunces',Georgia,serif;
       font-size: clamp(26px, 3.5vw, 38px);
-      font-weight: 400;
+      font-weight: 500;
       margin-bottom: 16px;
       letter-spacing: 0.5px;
     }
-    .cta-strip h3 em { color: var(--terracotta); font-style: italic; }
+    .cta-strip h3 em { color: var(--terracotta); }
     .cta-strip p {
       max-width: 640px;
       margin: 0 auto 28px;
@@ -535,9 +428,8 @@
       background: var(--terracotta);
       color: var(--green) !important;
       padding: 14px 32px;
-      font-size: 11px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 0.2px;
       font-weight: 600;
       text-decoration: none;
       border-radius: 2px;
@@ -548,9 +440,8 @@
       border: 1px solid rgba(196,168,130,0.6);
       color: var(--cream) !important;
       padding: 14px 32px;
-      font-size: 11px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 0.2px;
       font-weight: 600;
       text-decoration: none;
       border-radius: 2px;
@@ -558,10 +449,6 @@
     .cta-btn-outline:hover { background: rgba(196,168,130,0.15); }
 
     @media (max-width: 900px) {
-      .header-top, .nav-inner { padding-left: 24px; padding-right: 24px; }
-      .nav-inner { flex-wrap: wrap; gap: 18px; font-size: 11px; }
-      .header-actions { gap: 12px; font-size: 11px; }
-      .header-actions span { display: none; }
       .pledge-grid { grid-template-columns: 1fr; }
       .project-grid { grid-template-columns: 1fr; gap: 40px; }
       .impact-grid { grid-template-columns: repeat(2, 1fr); }
@@ -572,23 +459,6 @@
       .project-section, .gallery-section { padding: 60px 22px; }
     }
   </style>
-<style id="ah-mobile-nav">
-/* Mobile hamburger navigation - added 2026-06 */
-.nav-toggle{display:none;}
-@media (max-width:1024px){
-  header nav{position:relative;z-index:1000;display:flex;align-items:center;justify-content:flex-end;padding:8px 20px;overflow:visible;}
-  .nav-toggle{display:inline-flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;padding:8px 4px;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:600;color:var(--charcoal);}
-  .nav-toggle-bars{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:24px;}
-  .nav-toggle-bars span{display:block;height:2px;width:24px;background:var(--green);transition:transform .3s ease,opacity .2s ease;}
-  header nav .nav-inner{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;max-width:none;margin:0;padding:0;background:var(--cream);border-top:1px solid var(--stone);box-shadow:0 14px 30px rgba(45,74,62,.16);max-height:0;opacity:0;visibility:hidden;overflow:hidden;transition:max-height .35s ease,opacity .25s ease;}
-  header.nav-open nav .nav-inner{max-height:85vh;opacity:1;visibility:visible;overflow-y:auto;}
-  header nav .nav-inner a{padding:15px 24px;border-bottom:1px solid rgba(45,74,62,.08);white-space:normal;font-size:12px;}
-  header.nav-open .nav-toggle-bars span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-  header.nav-open .nav-toggle-bars span:nth-child(2){opacity:0;}
-  header.nav-open .nav-toggle-bars span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-}
-@media (prefers-reduced-motion:reduce){.nav-toggle-bars span,header nav .nav-inner{transition:none;}}
-</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C7V07R35FW"></script>
 <script>
@@ -599,40 +469,65 @@
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 
-<!-- ANNOUNCEMENT -->
-<div class="announcement-bar">
-  Third-Generation Certified Home Textiles Manufacturer · India · <a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a> · <a href="contact.html" style="color:inherit;text-decoration:underline;">Enquire</a>
-</div>
+<div class="sh-bar">Certified manufacturer since 1965 · Private label &amp; OEM · Shipping to 22 countries<span class="sh-bar-extra"> · <a href="mailto:hello@abhihome.in">hello@abhihome.in</a></span></div>
 
 <!-- HEADER -->
-<header>
-  <div class="header-top">
-    <div class="logo"><a class="logo-link" href="index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a></div>
-    <div class="header-actions">
-      <span><a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a></span>
-      <a href="infrastructure.html">Infrastructure</a>
-      <a href="sustainability.html">Sustainability</a>
-      <a href="contact.html" class="btn-catalogue" style="text-decoration:none;">Request Trade Catalogue</a>
-    </div>
+<header class="site-header">
+  <div class="sh-row">
+    <a class="sh-logo" href="/index.html" aria-label="Abhi Home®, go to home page">Abhi Home®<small>Manufacturer &amp; Exporter · India</small></a>
+    <nav class="sh-nav" id="primary-nav" aria-label="Main">
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-b">Bath Mats &amp; Rugs<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu sh-two" id="sh-m-b">
+          <li><a class="sh-all" href="/bath.html">All bath mats &amp; rugs</a></li>
+          <li><a href="/tufted-cotton-bath-mats.html">Tufted cotton</a></li>
+          <li><a href="/woven-bath-mats.html">Woven</a></li>
+          <li><a href="/reversible-cotton-bath-mats.html">Reversible</a></li>
+          <li><a href="/organic-bath-mats.html">Organic</a></li>
+          <li><a href="/kids-bath-mats.html">Kids'</a></li>
+          <li><a href="/shaped-bath-mats.html">Shaped</a></li>
+          <li><a href="/crochet-bath-mats.html">Crochet</a></li>
+          <li><a href="/chenille-bath-rugs.html">Chenille bath rugs</a></li>
+          <li><a href="/cotton-bath-rugs.html">Cotton bath rugs</a></li>
+          <li><a href="/bath-rug-sets.html">Bath rug sets</a></li>
+          <li><a href="/bath-runners.html">Runners &amp; large rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-p">Products<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-p">
+          <li><a href="/cushions.html">Cushions</a></li>
+          <li><a href="/bedding.html">Bedding</a></li>
+          <li><a href="/quilts.html">Quilts</a></li>
+          <li><a href="/throws.html">Throws &amp; blankets</a></li>
+          <li><a href="/curtains.html">Curtains</a></li>
+          <li><a href="/shower-curtains.html">Shower curtains</a></li>
+          <li><a href="/kitchen.html">Kitchen &amp; dining</a></li>
+          <li><a href="/pouffe.html">Pouffes &amp; seating</a></li>
+          <li><a href="/rugs.html">Rugs</a></li>
+        </ul>
+      </div>
+      <div class="sh-group">
+        <button class="sh-link" type="button" aria-expanded="false" aria-controls="sh-m-c">Company<span class="sh-chev" aria-hidden="true"></span></button>
+        <ul class="sh-menu" id="sh-m-c">
+          <li><a href="/about.html">About us</a></li>
+          <li><a href="/infrastructure.html">Infrastructure</a></li>
+          <li><a href="/sustainability.html">Sustainability &amp; certifications</a></li>
+          <li><a href="/carbon-footprint.html">Carbon footprint</a></li>
+          <li><a href="/jobs.html">Careers</a></li>
+        </ul>
+      </div>
+      <a class="sh-link" href="/blog/index.html">Buyer Guides</a>
+      <a class="sh-link" href="/contact.html">Contact</a>
+      <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    </nav>
+    <a class="sh-cta" href="/contact.html#enquiry-form">Request a catalogue</a>
+    <button class="sh-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sh-bars" aria-hidden="true"></span>Menu</button>
   </div>
-  <nav>
-    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-toggle-text">Menu</span></button>
-    <div class="nav-inner" id="primary-nav">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="bedding.html">Bedding</a>
-      <a href="cushions.html">Cushions</a>
-      <a href="throws.html">Throws &amp; Blankets</a>
-      <a href="curtains.html">Curtains</a>
-      <a href="bath.html">Bath Textiles</a>
-      <a href="kitchen.html">Kitchen &amp; Dining</a>
-      <a href="pouffe.html">Pouffe &amp; Seating</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </nav>
 </header>
 
 <!-- HERO + TICKER -->
@@ -828,15 +723,14 @@
       <span class="footer-cert">BCI Member</span>
       <span class="footer-cert">Higg Index Verified</span>
     </div>
-
-    <!-- FOOTER TREE TICKER (compact) -->
+        <!-- FOOTER TREE TICKER (compact) -->
     <div class="footer-tree-strip" style="text-align:center;padding:18px 20px;margin-bottom:34px;border:1px solid rgba(196,168,130,0.25);border-radius:4px;background:rgba(196,168,130,0.06);">
-      <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#C4A882;font-weight:600;margin-bottom:6px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px;"><path d="M12 22V10"/><path d="M12 12C8 12 5 9 5 5c4 0 7 3 7 7z"/><path d="M12 11c0-3 3-6 7-6 0 4-3 6-7 6z"/></svg>Live Tree Counter</div>
+      <div style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#C4A882;font-weight:600;margin-bottom:6px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:5px;"><path d="M12 22V10"/><path d="M12 12C8 12 5 9 5 5c4 0 7 3 7 7z"/><path d="M12 11c0-3 3-6 7-6 0 4-3 6-7 6z"/></svg>Live Tree Counter</div>
       <div style="font-family:'Fraunces',Georgia,serif;font-size:30px;font-weight:500;color:#FAF8F5;line-height:1;letter-spacing:0.5px;">
         <span class="tree-ticker-count" data-animate="true" data-duration="1500">0</span>
         <span style="font-size:14px;color:rgba(250,248,245,0.55);letter-spacing:2px;text-transform:uppercase;margin-left:8px;">trees planted</span>
       </div>
-      <div style="font-size:11px;color:rgba(250,248,245,0.5);margin-top:6px;letter-spacing:1px;">Target <span class="tree-ticker-goal">10,000+</span> in 2026 · <a href="carbon-footprint.html" style="color:#C4A882;text-decoration:none;border-bottom:1px solid rgba(196,168,130,0.4);">See our plantation programme →</a></div>
+      <div style="font-size:12px;color:rgba(250,248,245,0.5);margin-top:6px;letter-spacing:1px;">Target <span class="tree-ticker-goal">10,000+</span> in 2026 &middot; <a href="/carbon-footprint.html" style="color:#C4A882;text-decoration:none;border-bottom:1px solid rgba(196,168,130,0.4);">See our plantation programme &rarr;</a></div>
     </div>
 
     <div class="footer-top">
@@ -845,46 +739,55 @@
         <p class="footer-tagline">"Bringing warmth to every corner, responsibly."</p>
         <div class="footer-contact">
           <a class="mail-link" href="mailto:hello@abhihome.in">hello@abhihome.in</a><br>
-          <a href="contact.html" style="color: var(--terracotta);">Enquire</a><br>
+          <a href="/contact.html" style="color: var(--terracotta);">Enquire</a><br>
           www.abhihome.in
         </div>
-        <p class="footer-notice" style="font-size: 10px; opacity: 0.7; margin-top: 14px; line-height: 1.55; letter-spacing: 0.3px;">
+        <!-- LINKEDIN_LINK:BEGIN -->
+        <div class="footer-social" style="margin-top:20px;display:flex;align-items:center;gap:10px;">
+          <a href="https://www.linkedin.com/company/13447691/" target="_blank" rel="noopener noreferrer" aria-label="Follow Abhi Home on LinkedIn" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid rgba(196,168,130,0.4);border-radius:50%;color:#C4A882;text-decoration:none;transition:background 0.2s,color 0.2s;" onmouseover="this.style.background='#C4A882';this.style.color='#2C2C2C';" onmouseout="this.style.background='transparent';this.style.color='#C4A882';"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.452 20.452h-3.554V14.84c0-1.34-.026-3.06-1.867-3.06-1.867 0-2.153 1.458-2.153 2.963v5.71H9.324V9h3.414v1.561h.048c.476-.9 1.637-1.852 3.369-1.852 3.6 0 4.268 2.37 4.268 5.451v6.292zM5.337 7.433a2.064 2.064 0 01-2.064-2.065 2.064 2.064 0 112.064 2.065zm1.777 13.019H3.56V9h3.554v11.452zM22.227 0H1.77C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.77 24h20.454C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0h.002z"/></svg></a>
+          <span style="font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(196,168,130,0.9);font-weight:600;">Follow on LinkedIn</span>
+        </div>
+        <!-- LINKEDIN_LINK:END -->
+        <!-- BRAND_NOTICE -->
+        <p class="footer-notice" style="font-size: 12px; opacity: 0.7; margin-top: 14px; line-height: 1.55; letter-spacing: 0.3px;">
           Official website: <strong>www.abhihome.in</strong> &mdash; A third-generation family home-textile business in India since 1965, today trading as Abhi Home<sup>&reg;</sup> (a registered trademark). We are not affiliated with any other domain or business.
         </p>
+        <!-- /BRAND_NOTICE -->
       </div>
       <div>
         <p class="footer-col-title">Products</p>
         <ul class="footer-links">
-          <li><a href="bedding.html">Bedding</a></li>
-          <li><a href="cushions.html">Cushions</a></li>
-          <li><a href="throws.html">Throws &amp; Blankets</a></li>
-          <li><a href="curtains.html">Curtains</a></li>
-          <li><a href="bath.html">Bath Textiles</a></li>
-          <li><a href="shower-curtains.html">Shower Curtains</a></li>
-          <li><a href="kitchen.html">Kitchen &amp; Dining</a></li>
-          <li><a href="pouffe.html">Pouffe &amp; Seating</a></li>
+          <li><a href="/bedding.html">Bedding</a></li>
+          <li><a href="/cushions.html">Cushions</a></li>
+          <li><a href="/throws.html">Throws & Blankets</a></li>
+          <li><a href="/curtains.html">Curtains</a></li>
+          <li><a href="/bath.html">Bath Textiles</a></li>
+          <li><a href="/shower-curtains.html">Shower Curtains</a></li>
+          <li><a href="/kitchen.html">Kitchen & Dining</a></li>
+          <li><a href="/pouffe.html">Pouffe & Seating</a></li>
+          <li><a href="/rugs.html">Rugs</a></li>
         </ul>
       </div>
       <div>
         <p class="footer-col-title">Company</p>
         <ul class="footer-links">
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="sustainability.html">Sustainability</a></li>
-          <li><a href="carbon-footprint.html">Carbon Footprint</a></li>
-          <li><a href="infrastructure.html">Infrastructure</a></li>
-          <li><a href="jobs.html">Job Inquiry</a></li>
+          <li><a href="/about.html">About Us</a></li>
+          <li><a href="/sustainability.html">Sustainability</a></li>
+          <li><a href="/carbon-footprint.html">Carbon Footprint</a></li>
+          <li><a href="/infrastructure.html">Infrastructure</a></li>
+          <li><a href="/jobs.html">Job Inquiry</a></li>
           <li><a href="/blog/">Blog</a></li>
-          <li><a href="privacy-policy.html">Privacy Policy</a></li>
-          <li><a href="terms-of-use.html">Terms of Use</a></li>
+          <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="/terms-of-use.html">Terms of Use</a></li>
         </ul>
       </div>
       <div>
         <p class="footer-col-title">Trade</p>
         <ul class="footer-links">
-          <li><a href="contact.html">Request a Catalogue</a></li>
-          <li><a href="contact.html">Contact Us</a></li>
-          <li><a href="contact.html">Private Label</a></li>
-          <li><a href="contact.html">Custom Development</a></li>
+          <li><a href="/contact.html">Request a Catalogue</a></li>
+          <li><a href="/contact.html">Contact Us</a></li>
+          <li><a href="/contact.html">Private Label</a></li>
+          <li><a href="/contact.html">Custom Development</a></li>
         </ul>
       </div>
     </div>
@@ -927,22 +830,6 @@
   });
 </script>
 
-<script id="ah-mobile-nav-js">
-(function(){
-  var header=document.querySelector('header');
-  var toggle=header&&header.querySelector('.nav-toggle');
-  var navInner=header&&header.querySelector('.nav-inner');
-  if(!header||!toggle||!navInner)return;
-  function setOpen(open){
-    header.classList.toggle('nav-open',open);
-    toggle.setAttribute('aria-expanded',open?'true':'false');
-    toggle.setAttribute('aria-label',open?'Close menu':'Open menu');
-  }
-  toggle.addEventListener('click',function(e){e.stopPropagation();setOpen(!header.classList.contains('nav-open'));});
-  Array.prototype.forEach.call(navInner.querySelectorAll('a'),function(a){a.addEventListener('click',function(){setOpen(false);});});
-  document.addEventListener('click',function(e){if(header.classList.contains('nav-open')&&!header.contains(e.target))setOpen(false);});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'||e.keyCode===27)setOpen(false);});
-})();
-</script>
+<script src="/js/site-header.js"></script>
 </body>
 </html>
