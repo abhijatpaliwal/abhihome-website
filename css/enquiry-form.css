@@ -1,0 +1,24 @@
+/* Enquiry form section (.ah-enq) and hero quote button. Used by quilts, cushions and bedding. */
+.ah-enq{background:var(--sand);padding:72px 0;scroll-margin-top:150px;}
+.hero-cta{display:inline-block;text-decoration:none;background:var(--cream);color:var(--green);padding:15px 32px;font-size:15px;font-weight:600;border-radius:2px;}
+.hero-cta:hover,.hero-cta:focus-visible{background:var(--terracotta);color:var(--green-deep);}
+.ah-enq-inner{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:0.85fr 1.15fr;gap:56px;align-items:start;}
+.ah-enq h2{font-family:'Fraunces',Georgia,serif;font-size:38px;font-weight:500;color:var(--green);line-height:1.15;margin-bottom:16px;}
+.ah-enq h2 em{font-style:normal;}
+.ah-enq .lede{font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:15px;line-height:1.7;color:#4a4a4a;margin-bottom:22px;}
+.ah-enq .rea{font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13.5px;line-height:1.7;color:#4a4a4a;margin:0 0 8px;padding-left:22px;position:relative;}
+.ah-enq .rea:before{content:"\2713";position:absolute;left:0;color:var(--terracotta);font-weight:700;}
+.ah-enq form{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.ah-enq input,.ah-enq select,.ah-enq textarea{width:100%;padding:13px 15px;border:1px solid #d8d2c8;background:#fff;color:var(--charcoal);font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:14px;border-radius:2px;}
+.ah-enq textarea{grid-column:1/-1;min-height:110px;resize:vertical;}
+.ah-enq ::placeholder{color:#5C574F;}
+.ah-enq button{grid-column:1/-1;background:var(--green);color:var(--cream);border:none;padding:16px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;font-family:'Hanken Grotesk',system-ui,sans-serif;cursor:pointer;border-radius:2px;}
+.ah-enq button:hover{background:#22392f;}
+.ah-enq button:disabled{opacity:.6;cursor:default;}
+.ah-enq .consent{grid-column:1/-1;display:flex;align-items:flex-start;gap:10px;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:12.5px;line-height:1.55;color:var(--gray-mid);cursor:pointer;}
+.ah-enq .consent input{width:18px;height:18px;min-width:18px;flex:0 0 auto;margin:2px 0 0;padding:0;accent-color:var(--green);cursor:pointer;}
+.ah-enq .consent a{color:var(--green);font-weight:600;text-decoration:underline;}
+.ah-enq .status{grid-column:1/-1;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13.5px;margin:0;min-height:1em;}
+.ah-enq .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
+@media(max-width:1024px){.ah-enq{scroll-margin-top:110px;}}
+@media(max-width:900px){.ah-enq-inner{grid-template-columns:1fr;gap:32px;}.ah-enq form{grid-template-columns:1fr;}}
